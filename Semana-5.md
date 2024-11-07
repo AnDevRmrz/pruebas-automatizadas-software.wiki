@@ -6,7 +6,9 @@ A continuación se describen los resultados obtenidos de la semana 5 separados p
 3. Resumen de pros y contras de cada herramienta.
 
 
-## En la wiki del repositorio se detallan las 5 funcionalidades bajo pruebas con la información solicitada. [2 puntos] NOTA: si quieren definir más funcionalidades lo pueden hacer. El mínimo de funcionalides es 5.
+## Funcionalidades
+
+En la wiki del repositorio se detallan las 5 funcionalidades bajo pruebas con la información solicitada. [2 puntos] NOTA: si quieren definir más funcionalidades lo pueden hacer. El mínimo de funcionalides es 5.
 
 ### Funcionalidad 1
 
@@ -39,7 +41,8 @@ Descripción:
 Usos:
 
 
-## En la wiki del repositorio se describen los 20 escenarios de pruebas con la información solicitada. [3 puntos]
+## Escenarios de pruebas
+En la wiki del repositorio se describen los 20 escenarios de pruebas con la información solicitada. [3 puntos]
 
 ### Escenario Prueba 1:
 
@@ -204,7 +207,9 @@ Usos:
 
 * Funcionalidad asociada:
 
-## En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas. Estos deben ser coherentes con las características de las herramientas. [15 puntos]
+## Herramientas
+
+En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas. Estos deben ser coherentes con las características de las herramientas. [15 puntos]
 
 
 ### Cypress
