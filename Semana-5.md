@@ -10,206 +10,36 @@ A continuación se describen los resultados obtenidos de la semana 5 separados p
 
 En la wiki del repositorio se detallan las 5 funcionalidades bajo pruebas con la información solicitada. [2 puntos] NOTA: si quieren definir más funcionalidades lo pueden hacer. El mínimo de funcionalides es 5.
 
-### Funcionalidad 1
+### Funcionalidad 1: Pages
 
 Descripción:
 
 Usos:
 
-### Funcionalidad 2
+### Funcionalidad 2: Posts
 
 Descripción:
 
 Usos:
 
-### Funcionalidad 3
+### Funcionalidad 3: Tags
 
 Descripción:
 
 Usos:
 
-### Funcionalidad 4
+### Funcionalidad 4: Members
 
 Descripción:
 
 Usos:
 
-### Funcionalidad 5
+### Funcionalidad 5: Settings / Sign In
 
 Descripción:
 
 Usos:
 
-# Kraken
-
-## Escenarios de pruebas
-En la wiki del repositorio se describen los 20 escenarios de pruebas con la información solicitada. [3 puntos]
-
-### Escenario Prueba 1:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 2:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 3:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 4:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 5:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 6:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-
-### Escenario Prueba 7:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 8:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 9:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 10:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 11:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 12:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 13:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-
-### Escenario Prueba 14:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 15:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 16:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 17:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 18:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-### Escenario Prueba 19:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-
-### Escenario Prueba 20:
-
-* Id:
-
-* Descripción:
-
-* Funcionalidad asociada:
-
-
-# Playwright
 
 ## Escenarios de pruebas
 En la wiki del repositorio se describen los 20 escenarios de pruebas con la información solicitada. [3 puntos]
