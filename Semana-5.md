@@ -40,6 +40,176 @@ Descripción:
 
 Usos:
 
+# Kraken
+
+## Escenarios de pruebas
+En la wiki del repositorio se describen los 20 escenarios de pruebas con la información solicitada. [3 puntos]
+
+### Escenario Prueba 1:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 2:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 3:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 4:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 5:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 6:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+
+### Escenario Prueba 7:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 8:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 9:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 10:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 11:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 12:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 13:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+
+### Escenario Prueba 14:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 15:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 16:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 17:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 18:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+### Escenario Prueba 19:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+
+### Escenario Prueba 20:
+
+* Id:
+
+* Descripción:
+
+* Funcionalidad asociada:
+
+
+# Playwright
 
 ## Escenarios de pruebas
 En la wiki del repositorio se describen los 20 escenarios de pruebas con la información solicitada. [3 puntos]
@@ -210,19 +380,6 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 ## Herramientas
 
 En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas. Estos deben ser coherentes con las características de las herramientas. [15 puntos]
-
-
-### Cypress
-
-* Pros:
-
-* Contras:
-
-### Puppeteer
-
-* Pros:
-
-* Contras:
 
 ### Playwright
 
