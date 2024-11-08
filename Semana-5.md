@@ -229,3 +229,10 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 * Pros:
 
 * Contras:
+
+### Kraken
+
+* Pros:
+
+* Contras:
+
