@@ -76,7 +76,7 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 * **Funcionalidad asociada**:
 
-### Escenario Prueba 5:
+### Escenario Prueba 5: 
 
 * **Id**:
 
@@ -84,45 +84,36 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 * **Funcionalidad asociada**:
 
-### Escenario Prueba 6:
+### Escenario Prueba 6
 
-* **Id**:
+* **Id**: 006 - Create Page
+* **Descripción**: Crea una página ingresando su título y descripción. El objetivo es **Crear** la página y verificar su correcta creación mediante un mensaje de pop-up.
+* **Funcionalidad asociada**: Page
 
-* **Descripción**:
+### Escenario Prueba 7
 
-* **Funcionalidad asociada**:
+* **Id**: 007 - Edit Page
+* **Descripción**: Edita una página cambiando su título y descripción. El objetivo es **Editar** la página y ver los cambios reflejados en el listado de páginas.
+* **Funcionalidad asociada**: Page
 
-### Escenario Prueba 7:
+### Escenario Prueba 8
 
-* **Id**:
+* **Id**: 008 - Preview Page
+* **Descripción**: Permite ver una página ya creada tal como se vería desplegada en la nube. El objetivo es **Permitir** la visualización del título y la descripción de la página como la vería un usuario.
+* **Funcionalidad asociada**: Page
 
-* **Descripción**:
+### Escenario Prueba 9
 
-* **Funcionalidad asociada**:
+* **Id**: 009 - Filter Page
+* **Descripción**: Crea una página en modo draft y utiliza el filtro para confirmar que el único draft visible es el recientemente creado. El objetivo es **Filtrar** el listado para ver el título y el atributo draft en el filtro aplicado.
+* **Funcionalidad asociada**: Page
 
-### Escenario Prueba 8:
+### Escenario Prueba 10
 
-* **Id**:
+* **Id**: 010 - Delete Page
+* **Descripción**: Elimina una página. El objetivo es **Eliminar** la página y confirmar que ya no aparece en el listado de páginas.
+* **Funcionalidad asociada**: Page
 
-* **Descripción**:
-
-* **Funcionalidad asociada**:
-
-### Escenario Prueba 9:
-
-* **Id**:
-
-* **Descripción**:
-
-* **Funcionalidad asociada**:
-
-### Escenario Prueba 10:
-
-* **Id**:
-
-* **Descripción**:
-
-* **Funcionalidad asociada**:
 
 ### Escenario Prueba 11:
 
