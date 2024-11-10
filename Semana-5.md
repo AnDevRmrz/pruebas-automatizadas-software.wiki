@@ -52,9 +52,19 @@ Usos:
 
 ### Funcionalidad 3: Tags
 
-Descripción:
+Descripción: La funcionalidad de Tag Management permite a los usuarios organizar y categorizar el contenido mediante el uso de etiquetas (tags). Estas etiquetas pueden ser públicas, visibles para todos los visitantes, o internas, usadas solo para la organización interna del sitio. Los usuarios pueden personalizar cada etiqueta con colores, imágenes y configuraciones avanzadas de metadatos y tarjetas de redes sociales para mejorar la visibilidad en motores de búsqueda y redes sociales.
 
 Usos:
+
+* Crear Nueva Etiqueta: Permite crear una etiqueta nueva, asignándole un nombre, color, imagen, y descripción. Los usuarios pueden establecer si la etiqueta será pública o interna según sus necesidades de organización de contenido.
+
+* Editar Etiqueta: Los usuarios pueden modificar etiquetas existentes, cambiando detalles como el nombre, el color, la imagen, el slug (URL amigable) y la descripción. Esta flexibilidad permite actualizar y mantener la estructura de etiquetas de manera organizada.
+
+* Organizar Publicaciones por Etiquetas: Las etiquetas se pueden asignar a publicaciones específicas para clasificarlas en el sitio. Esto facilita que los visitantes encuentren contenido relacionado o específico mediante filtros basados en etiquetas.
+
+* Configurar Metadatos y Tarjetas Sociales: Cada etiqueta cuenta con opciones de personalización avanzada para SEO y redes sociales, como metadatos, configuración de tarjeta para Facebook y otras redes sociales, e inyección de código. Esto permite mejorar la visibilidad y el atractivo del contenido en diferentes plataformas.
+
+* Visualizar y Gestionar Listado de Etiquetas: Los usuarios pueden ver todas las etiquetas creadas en un listado que muestra el nombre, el slug y la cantidad de publicaciones asociadas a cada etiqueta. Esto facilita la revisión rápida y la gestión de las etiquetas aplicadas en el contenido del sitio.
 
 ### Funcionalidad 4: Members
 
