@@ -12,9 +12,22 @@ En la wiki del repositorio se detallan las 5 funcionalidades bajo pruebas con la
 
 ### Funcionalidad 1: Pages
 
-Descripción:
+
+Descripción: La funcionalidad de Page Management permite la creación, edición, previsualización, filtrado y eliminación de páginas dentro del sistema de administración de contenido (CMS). Con esta funcionalidad, los usuarios pueden gestionar páginas para su sitio web, ya sea creando contenido nuevo, actualizando información existente o filtrando y organizando el contenido en draft, publicado o destacado.
 
 Usos:
+
+_Crear Página: Permite a los usuarios crear una nueva página ingresando un título y una descripción. Una vez creada, la página aparece en el listado con su estado (por ejemplo, draft, published, etc)._
+
+_Editar Página: Proporciona la capacidad de editar páginas ya existentes, permitiendo modificar el título y la descripción. Los cambios realizados se reflejan en el listado de páginas._
+
+_Previsualizar Página: Los usuarios pueden ver una vista previa de cómo se vería la página cuando esté publicada en el sitio, lo cual es útil para verificar el diseño y el contenido desde la perspectiva de un usuario final._
+
+_Filtrar Páginas: Permite aplicar filtros al listado de páginas, como mostrar solo páginas en draft, publicadas o destacadas. Los filtros adicionales incluyen el tipo de acceso (público, solo para miembros, solo para miembros de pago) y el autor de la página._
+
+_Eliminar Página: Los usuarios pueden eliminar una página del listado de manera definitiva. Esta acción asegura que el contenido no deseado o antiguo sea removido del sitio._
+
+_Publicar Página: Una vez que una página está lista, el usuario puede publicarla, lo que hace que el contenido esté disponible para los visitantes del sitio._
 
 ### Funcionalidad 2: Posts
 
