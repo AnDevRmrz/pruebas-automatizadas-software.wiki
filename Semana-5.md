@@ -194,7 +194,7 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 * **Id**: 019 - Settings - set title and description
 
-* **Descripción**: En la configuración de settings generales, se busca cambiar el title y la descripción general de ghost. Para confirmar los cambios, simplemente revisamos que la actualización se haya efectuado correctamente.
+* **Descripción**: En la configuración de settings generales, se busca cambiar el título y la descripción general de ghost. Para confirmar los cambios, simplemente revisamos que la actualización se haya efectuado correctamente.
 
 * **Funcionalidad asociada**: Settings
 
