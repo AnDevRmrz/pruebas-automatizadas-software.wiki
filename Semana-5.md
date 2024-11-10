@@ -166,46 +166,46 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 * Funcionalidad asociada:
 
-### Escenario Prueba 16:
+### Escenario Prueba 16
 
-* Id:
+* Id: 016 - Create Tag
 
-* Descripción:
+* Descripción: Crear un tag ingresando el tag name, tag description y tag slug. La idea es ver que el nuevo Tag se encuentra en la lista de Tags.
 
-* Funcionalidad asociada:
+* Funcionalidad asociada: Tags
 
-### Escenario Prueba 17:
+### Escenario Prueba 17
 
-* Id:
+* Id: 017 - Edit Tag
 
-* Descripción:
+* Descripción: Editar un tag actualizando el tag name, tag description y tag slug. La idea es ver que la nueva informacion del Tag se encuentre en la lista de Tags.
 
-* Funcionalidad asociada:
+* Funcionalidad asociada: Tags
 
 ### Escenario Prueba 18:
 
-* Id:
+* Id: 018 - Delete Tag
 
-* Descripción:
+* Descripción: La idea es eliminar uno de los tags existentes y verificar que ya no aparezca en la lista de Tags.
 
-* Funcionalidad asociada:
+* Funcionalidad asociada: Tags
 
-### Escenario Prueba 19:
+### Escenario Prueba 19
 
-* Id:
+* Id: 019 - Settings - set title and description
 
-* Descripción:
+* Descripción: En la configuración de settings generales, se busca cambiar el title y la descripción general de ghost. Para confirmar los cambios, simplemente revisamos que la actualización se haya efectuado correctamente.
 
-* Funcionalidad asociada:
+* Funcionalidad asociada: Settings
 
 
-### Escenario Prueba 20:
+### Escenario Prueba 20
 
-* Id:
+* Id: 020 - Settings - set site timezone
 
-* Descripción:
+* Descripción: En la configuración de settings generales, se busca cambiar timezone general de ghost. Para confirmar los cambios, simplemente revisamos que la actualización se haya efectuado correctamente.
 
-* Funcionalidad asociada:
+* Funcionalidad asociada: Settings
 
 ## Herramientas
 
