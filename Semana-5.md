@@ -68,9 +68,23 @@ Usos:
 
 ### Funcionalidad 4: Members
 
-Descripción: Permite la creación, edición, listado, filtrado y eliminación de members.
+Descripción: La funcionalidad de Member Management permite a los administradores gestionar los suscriptores del sitio, creando y organizando listas de miembros que pueden suscribirse a contenidos y recibir newsletters. Esta herramienta es clave para desarrollar y retener una audiencia, permitiendo enviar contenido exclusivo a los miembros y controlar su participación en el sitio.
 
 Usos:
+
+* Agregar Nuevo Miembro: Permite añadir manualmente un nuevo miembro proporcionando su nombre, correo electrónico y etiquetas personalizadas para una mejor organización. Los administradores también pueden agregar notas internas para cada miembro.
+
+* Gestionar Suscripciones a Newsletters: Los administradores pueden activar o desactivar la suscripción de cada miembro a las newsletters, controlando si recibirán o no correos electrónicos de actualización.
+
+* Filtrar y Buscar Miembros: La herramienta ofrece una amplia variedad de filtros para organizar y segmentar a los miembros. Los filtros incluyen parámetros como nombre, correo, fecha de suscripción, última vez que se vio, tasa de apertura de correos, y más, facilitando la segmentación y análisis de la audiencia.
+
+* Editar Información del Miembro: Permite actualizar la información básica de un miembro, como su nombre, correo y etiquetas. Los administradores también pueden ver la actividad del miembro, como el historial de engagement y la información de suscripción.
+
+* Importar y Exportar Miembros: Los administradores pueden importar listas de miembros desde un archivo CSV o exportar la lista completa para integrarla con otras herramientas de marketing o análisis.
+
+* Funciones Avanzadas de Gestión: Opciones avanzadas permiten impersonar al miembro, cerrar sesión en todos los dispositivos o eliminarlo completamente de la base de datos de suscriptores.
+
+* Análisis de Engagement: Muestra estadísticas de interacción con los correos, como la tasa de apertura y clics, para evaluar la efectividad de las campañas de email y el engagement de cada miembro.
 
 ### Funcionalidad 5: Settings
 
