@@ -201,11 +201,11 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 ### Escenario Prueba 20
 
-* Id: 020 - Settings - set site timezone
+* **Id**: 020 - Settings - set site timezone
 
-* Descripción: En la configuración de settings generales, se busca cambiar timezone general de ghost. Para confirmar los cambios, simplemente revisamos que la actualización se haya efectuado correctamente.
+* **Descripción**: En la configuración de settings generales, se busca cambiar timezone general de ghost. Para confirmar los cambios, simplemente revisamos que la actualización se haya efectuado correctamente.
 
-* Funcionalidad asociada: Settings
+* **Funcionalidad** asociada: Settings
 
 ## Herramientas
 
