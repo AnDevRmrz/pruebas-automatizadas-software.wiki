@@ -30,7 +30,7 @@ Usos:
 
 ### Funcionalidad 4: Members
 
-Descripción:
+Descripción: Permite la creación, edición, listado, filtrado y eliminación de members.
 
 Usos:
 
