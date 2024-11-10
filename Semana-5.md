@@ -88,9 +88,47 @@ Usos:
 
 ### Funcionalidad 5: Settings
 
-Descripción:
+**Descripción:** La sección de **Settings** en Ghost permite a los administradores configurar y personalizar los aspectos esenciales del sitio web. Esta área facilita la administración de la identidad del sitio, el diseño, el acceso de los miembros y las integraciones avanzadas con otras herramientas.
 
-Usos:
+**Usos:**
+
+- **Configuración Básica:**
+  - **Title & Description:** Establece el título y la descripción del sitio, visibles en motores de búsqueda y navegadores.
+  - **Site Timezone:** Configura la zona horaria del sitio para que las publicaciones reflejen la fecha y hora correctas.
+  - **Publication Language:** Selecciona el idioma principal del sitio para mejorar la accesibilidad y el SEO.
+  - **Meta Data:** Proporciona información adicional para motores de búsqueda, optimizando la visibilidad en Google.
+
+- **Personalización del Sitio:**
+  - **Design & Branding:** Permite personalizar la apariencia del sitio, incluyendo temas, colores y el logo, para alinear el diseño con la marca.
+  - **Navigation:** Configura menús primarios y secundarios para facilitar la navegación de los usuarios.
+  - **Announcement Bar:** Destaca mensajes importantes o promociones en la parte superior del sitio.
+
+- **Membresías:**
+  - **Portal Settings:** Personaliza el flujo de registro y suscripción de los miembros, permitiendo una experiencia de usuario amigable.
+  - **Access:** Define las opciones de acceso y suscripción, incluyendo quién puede registrarse y el nivel de acceso a los contenidos.
+  - **Tiers:** Configura planes de suscripción con precios personalizados, y utiliza **Stripe** para procesar pagos de membresía.
+  - **Analytics:** Activa el seguimiento de datos como aperturas de correos y clics en enlaces para entender el engagement de los miembros.
+
+- **Crecimiento:**
+  - **Recommendations:** Permite recomendar publicaciones a la audiencia y recibir recomendaciones de otros sitios.
+  - **Embeddable Signup Form:** Facilita el crecimiento de la audiencia mediante formularios de registro que pueden insertarse en cualquier parte de la web.
+
+- **Newsletters y Email:**
+  - **Newsletter Sending:** Activa el envío de newsletters y establece si los posts se enviarán por email a los suscriptores.
+  - **Default Recipients:** Configura los destinatarios predeterminados para cada nuevo contenido publicado.
+  - **Mailgun Integration:** Integra Mailgun para envíos masivos de correos, mejorando la capacidad de distribución de newsletters.
+
+- **Configuración Avanzada:**
+  - **Integrations:** Conecta el sitio con aplicaciones como **Zapier**, **Slack** y **Unsplash** para mejorar la funcionalidad y la automatización.
+  - **Migration Tools:** Permite importar y exportar contenido y suscriptores desde y hacia otras plataformas (ej. Substack, Medium, Mailchimp).
+  - **Code Injection:** Añade código personalizado en el sitio, ideal para rastreadores o personalización avanzada.
+  - **Labs:** Área para probar funciones experimentales de Ghost.
+  - **History:** Registra los eventos del sistema, útil para revisar cambios y actividades recientes.
+  - **Danger Zone:** Opción para eliminar todo el contenido del sitio de forma permanente, útil en situaciones de reinicio completo.
+
+
+
+
 
 
 ## Escenarios de pruebas
