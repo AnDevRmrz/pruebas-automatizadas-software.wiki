@@ -213,26 +213,30 @@ En la wiki del repo se describen los pros y contras de las dos herramientas util
 
 ### Playwright
 
-* Pros: 
+Pros: 
+
 - La documentación de playwright es muy clara. Nos ayudó bastante para automatizar todos los escenarios.
 - Es multiplataforma. Funciona sin problemas en windows, linux y mac.
 - Su implementación es adaptable por lo que hay varias formas de lograr un proyecto de automatización.
 - Es un framework más estable. Tiene una comunidad enorme que lo soporta.
 
-* Contras:
+Contras:
 
 - El manejo de eventos asíncronos por cada acción dentro del DOM puede llegar a ser algo confuso o complicado de manejar.
 
 
 ### Kraken
 
-* Pros:
+Pros:
+
 - La definición de escenarios de prueba utilizando Gherkins es muy intuitiva.
 - Los steps a definir asociados a los escenarios de prueba también son fáciles de conectar.
 - Para las personas que no son tan técnicas, estas pruebas vienen siendo muy recomendadas ya que la definición de Gherkins ayuda a entender qué se quiere realizar con la automatización de pruebas.
 
-* Contras:
+Contras:
+
 - Hay que instalar un componente llamado ADB, inluso si sólo se quiere automatizar un proyecto web.
 - No hay documentación suficiente para apoyarse.
 - No logramos unir varios escenarios de prueba definidos en un solo archivo **.feature**. Esto lo vemos como un contra porque coincidimos que tiene mas sentido reunir las pruebas dentro de un mismo archivo.
 - No encontramos una forma estandarizada para ejecutar una prueba en particular. Todas se tienen que ejecutar secuencialmente.
+- Se intentó ejecutar la automatización de las pruebas en sistemas windows pero simplemente no fuimos capaces de hacerlo funcionar. Al pasarlo a Linux, funcionó sin ningún problema.
