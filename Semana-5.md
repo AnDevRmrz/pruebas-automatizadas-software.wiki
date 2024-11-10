@@ -17,23 +17,38 @@ Descripción: La funcionalidad de Page Management permite la creación, edición
 
 Usos:
 
-_Crear Página: Permite a los usuarios crear una nueva página ingresando un título y una descripción. Una vez creada, la página aparece en el listado con su estado (por ejemplo, draft, published, etc)._
+* Crear Página: Permite a los usuarios crear una nueva página ingresando un título y una descripción. Una vez creada, la página aparece en el listado con su estado (por ejemplo, draft, published o scheduled).
 
-_Editar Página: Proporciona la capacidad de editar páginas ya existentes, permitiendo modificar el título y la descripción. Los cambios realizados se reflejan en el listado de páginas._
+* Editar Página: Proporciona la capacidad de editar páginas ya existentes, permitiendo modificar el título y la descripción. Los cambios realizados se reflejan en el listado de páginas.
 
-_Previsualizar Página: Los usuarios pueden ver una vista previa de cómo se vería la página cuando esté publicada en el sitio, lo cual es útil para verificar el diseño y el contenido desde la perspectiva de un usuario final._
+* Previsualizar Página: Los usuarios pueden ver una vista previa de cómo se vería la página cuando esté publicada en el sitio, lo cual es útil para verificar el diseño y el contenido desde la perspectiva de un usuario final.
 
-_Filtrar Páginas: Permite aplicar filtros al listado de páginas, como mostrar solo páginas en draft, publicadas o destacadas. Los filtros adicionales incluyen el tipo de acceso (público, solo para miembros, solo para miembros de pago) y el autor de la página._
+* Filtrar Páginas: Permite aplicar filtros al listado de páginas, como mostrar solo páginas en draft, publicadas o destacadas. Los filtros adicionales incluyen el tipo de acceso (público, solo para miembros, solo para miembros de pago) y el autor de la página.
 
-_Eliminar Página: Los usuarios pueden eliminar una página del listado de manera definitiva. Esta acción asegura que el contenido no deseado o antiguo sea removido del sitio._
+* Eliminar Página: Los usuarios pueden eliminar una página del listado de manera definitiva. Esta acción asegura que el contenido no deseado o antiguo sea removido del sitio.
 
-_Publicar Página: Una vez que una página está lista, el usuario puede publicarla, lo que hace que el contenido esté disponible para los visitantes del sitio._
+* Publicar Página: Una vez que una página está lista, el usuario puede publicarla, lo que hace que el contenido esté disponible para los visitantes del sitio.
 
 ### Funcionalidad 2: Posts
 
-Descripción:
+
+Descripción: La funcionalidad de Post Management permite a los usuarios crear, editar, previsualizar, filtrar y eliminar publicaciones en un sitio web. Este sistema de gestión es esencial para organizar y controlar el contenido que será visible para los visitantes del sitio, brindando opciones para programar, destacar y establecer el acceso a las publicaciones según diferentes niveles de visibilidad y autoría.
 
 Usos:
+
+* Crear Publicación: Permite a los usuarios iniciar una nueva publicación ingresando un título y el contenido. Esta publicación puede guardarse en modo draft o publicarse directamente para que esté visible en el sitio.
+
+* Editar Publicación: Brinda la capacidad de modificar una publicación existente, permitiendo cambiar el título, contenido, etiquetas y configuración de acceso. Los cambios se reflejan inmediatamente en el listado de publicaciones.
+
+* Previsualizar Publicación: Los usuarios pueden ver una vista previa de cómo se verá la publicación en el sitio, permitiendo verificar la apariencia y el contenido desde la perspectiva de un usuario final antes de publicar.
+
+* Filtrar Publicaciones: Ofrece varios filtros para organizar el listado de publicaciones, tales como mostrar solo borradores, publicaciones destacadas o publicaciones programadas. Los filtros adicionales incluyen el acceso (público, solo para miembros, solo para miembros de pago), autor y etiquetas.
+
+* Eliminar Publicación: Permite al usuario eliminar una publicación, asegurando que contenido obsoleto o innecesario ya no esté disponible en el sitio.
+
+* Publicar o Programar Publicación: Los usuarios pueden publicar una entrada inmediatamente o programarla para que se publique en una fecha y hora específicas. Esta opción es útil para planificar la visibilidad del contenido.
+
+* Configurar Acceso y Características Adicionales: En la configuración de cada publicación, los usuarios pueden definir el acceso, asignar etiquetas, añadir imágenes destacadas y ajustar opciones avanzadas como inyección de código o metadatos para SEO y tarjetas de redes sociales.
 
 ### Funcionalidad 3: Tags
 
