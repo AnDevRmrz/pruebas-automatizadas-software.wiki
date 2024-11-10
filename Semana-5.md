@@ -34,7 +34,7 @@ Descripción:
 
 Usos:
 
-### Funcionalidad 5: Settings / Sign In
+### Funcionalidad 5: Settings
 
 Descripción:
 
@@ -46,125 +46,123 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 ### Escenario Prueba 1:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 2:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 3:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 4:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 5:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 6:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
-
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 7:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 8:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 9:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 10:
 
-* Id:
+* **Id**:
 
-* Descripción:
+* **Descripción**:
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 11:
 
-* Id:
+* **Id**: 011 - Create Member
 
-* Descripción:
+* **Descripción**: Crea un member ingresando su nombre y correo. El objetivo es poder ver el member recién creado en el listado de members.
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**: Members
 
 ### Escenario Prueba 12:
 
-* Id:
+* **Id**: 012 - Edit Member
 
-* Descripción:
+* **Descripción**: Edita un member actualizando su nombre y correo. Los cambios deben verse reflejados en el listado de members.
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**: Members
 
 ### Escenario Prueba 13:
 
-* Id:
+* **Id**: 013 - Delete Member
 
-* Descripción:
+* **Descripción**: Elimina un miembro. Después de ser eliminado, no se debe ver en el listado de miembros.
 
-* Funcionalidad asociada:
-
+* **Funcionalidad asociada**: Members
 
 ### Escenario Prueba 14:
 
-* Id:
+* **Id**: 014 - Create Member with Invalid Email
 
-* Descripción:
+* **Descripción**: Intenta crear un miembro utilizando un correo no válido. Debería mostrarse un error indicando que el correo es incorrecto y no debería aparecer un nuevo miembro con el correo inválido en la lista de members.
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**: Members
 
 ### Escenario Prueba 15:
 
-* Id:
+* **Id**: 015 - Filter Member
 
-* Descripción:
+* **Descripción**: Filtra los miembros que se muestran en la lista de members usando un nombre.
 
-* Funcionalidad asociada:
+* **Funcionalidad asociada**: Members
 
 ### Escenario Prueba 16
 
