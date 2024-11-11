@@ -136,7 +136,7 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 ### Escenario Prueba 1:
 
-* **Id**: 01 - List Posts
+* **Id**: 001 - List Posts
 
 * **Descripción**: Se listan todos los posts creados en la aplicación de ghost con la posibilidad de filtrarlos por el estado.
 
@@ -144,7 +144,7 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 ### Escenario Prueba 2:
 
-* **Id**: 02 - Create Post
+* **Id**: 002 - Create Post
 
 * **Descripción**: Crear un post incluyendo el título y el contenido. El post será publicado y se podrá ver en la lista de posts.
 
@@ -152,7 +152,7 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 ### Escenario Prueba 3:
 
-* **Id**: 03 - Analytic Post
+* **Id**: 003 - Analytic Post
 
 * **Descripción**: En la lista de posts, podemos ir a la sección de analytics de un post en particular. La idea es revisar dichas métricas.
 
@@ -160,7 +160,7 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 ### Escenario Prueba 4:
 
-* **Id**: 04 - Edit Post
+* **Id**: 004 - Edit Post
 
 * **Descripción**: Editar la información de un post ingresando un nuevo título y una nueva descripción. La idea es poder ver reflejados esos cambios en la lista de posts.
 
@@ -168,7 +168,7 @@ En la wiki del repositorio se describen los 20 escenarios de pruebas con la info
 
 ### Escenario Prueba 5: 
 
-* **Id**: 05 - Delete Post
+* **Id**: 005 - Delete Post
 
 * **Descripción**: Eliminar un post existente. Al ser eliminado, este ya no puede aparecer en la lista de posts.
 
