@@ -214,15 +214,15 @@ En la wiki del repositorio se detallan los 10 escenarios, y las funcionalidades 
 
 Se reportan por lo menos 5 diferencias visuales en el sistema de registro de incidencia del grupo, siguiendo el formato establecido por el grupo. [5 puntos]
 
-Issue 1:
+Issue 1: [Issue_1_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/35)
 
-Issue 2:
+Issue 2: [Issue_2_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/36)
 
-Issue 3:
+Issue 3: [Issue_3_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/37)
 
-Issue 4:
+Issue 4: [Issue_4_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/38)
 
-Issue 5:
+Issue 5: [Issue_5_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/39)
 
 ## Herramientas
 
