@@ -264,3 +264,5 @@ En la wiki del repo se encuentra el enlace al video de explicación de procedimi
 
 En la wiki del repo se encuentran los enlaces a las estrategias de prueba actualizadas para incluir pruebas de regresión visual. Cada estrategia es coherentes con el presupuesto y las decisiones están bien soportados con datos adicionales que deben estar descritos o referenciados en la plantilla de la estrategia. Las estrategias deben estar alojadas en algún gestor de contenido (OneDrive, Google Drive, etc.), debe ser público o debe permitir el acceso a cuentas de la Universidad de Los Andes. [10 puntos]
 
+Link Repo: [semana_6_estrategias_pruebas_actualizadas](https://drive.google.com/drive/folders/1vs9MlCeGFBjfbLoyDa4MKh1lgBmySf-9?usp=sharing)
+
