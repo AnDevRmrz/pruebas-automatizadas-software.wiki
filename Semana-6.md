@@ -227,6 +227,33 @@ Issue 5:
 ## Herramientas
 
 En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas para las pruebas de regresión visual. Los pros/contras deben ser coherentes con las características de las herramientas. [10 puntos]
+### Resemble.js
+
+Pros:
+
+- Flexibilidad en la configuración de tolerancia: Permite ajustar los parámetros para identificar cambios mínimos entre imágenes, lo cual es útil para ignorar diferencias irrelevantes.
+- Compatibilidad con múltiples formatos: Soporta diversos formatos de imagen, como PNG y JPEG, facilitando su integración en diferentes entornos.
+- Análisis detallado de diferencias: Genera mapas de diferencias visualmente interpretables, destacando áreas específicas que han cambiado.
+
+Contras:
+
+- Limitaciones en análisis de precisión: No es ideal para detectar diferencias extremadamente pequeñas en imágenes de alta resolución.
+- Documentación limitada: Comparada con otras herramientas, la documentación es básica y podría requerir investigación adicional para implementar configuraciones avanzadas.
+- Escalabilidad limitada: Puede ser ineficiente al comparar un gran número de imágenes o en escenarios de integración continua con alta carga.
+
+
+### PixelMatch
+
+Pros:
+- Alta precisión: Diseñado para comparaciones pixel a pixel, ideal para detectar diferencias mínimas entre imágenes.
+- Compatible con flujos de trabajo modernos: Funciona bien en integraciones con frameworks de frontend y herramientas de testing como Puppeteer o Cypress.
+- Configuración sencilla: Es fácil de implementar y utilizar, especialmente en proyectos donde ya se maneja Canvas o imágenes como parte del flujo de trabajo.
+
+Contras:
+
+- Limitación en visualización: Aunque detecta diferencias pixel a pixel, su salida visual es menos descriptiva que la de Resemble.js.
+- Menos personalización: No tiene tantas opciones configurables para tolerancia u otros ajustes como Resemble.js.
+- No destaca áreas específicas: A diferencia de Resemble.js, no identifica de forma nativa regiones específicas del cambio, sino que se basa en la comparación de píxeles global.
 
 
 ## Enlace video
