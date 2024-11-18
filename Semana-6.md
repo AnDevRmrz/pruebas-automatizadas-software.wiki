@@ -260,7 +260,7 @@ Contras:
 
 En la wiki del repo se encuentra el enlace al video de explicación de procedimiento realizado en la semana para habilitar la toma de capturas de pantalla, las decisiones tomadas respecto a la construcción del reporte y una breve explicación de los resultados obtenidos en la semana. El video debe estar alojado en algún gestor de contenido (OneDrive, Youtube, etc), debe ser público o debe permitir el acceso a cuentas de la Universidad de Los Andes. [10 puntos]
 
-Link Video Cargado: [semana_6_estrategias_pruebas_actualizadas](https://drive.google.com/drive/folders/1vs9MlCeGFBjfbLoyDa4MKh1lgBmySf-9?usp=sharing)
+Link Video Cargado: [semana_6_video](https://drive.google.com/drive/folders/1vs9MlCeGFBjfbLoyDa4MKh1lgBmySf-9?usp=sharing)
 
 ## Estrategia de pruebas actualizada
 
