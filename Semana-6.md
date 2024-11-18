@@ -224,6 +224,7 @@ Issue 4: [Issue_4_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas
 
 Issue 5: [Issue_5_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/39)
 
+Issue 6: [Issue_6_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/40)
 ## Herramientas
 
 En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas para las pruebas de regresión visual. Los pros/contras deben ser coherentes con las características de las herramientas. [10 puntos]
@@ -233,27 +234,26 @@ Pros:
 
 - Flexibilidad en la configuración de tolerancia: Permite ajustar los parámetros para identificar cambios mínimos entre imágenes, lo cual es útil para ignorar diferencias irrelevantes.
 - Compatibilidad con múltiples formatos: Soporta diversos formatos de imagen, como PNG y JPEG, facilitando su integración en diferentes entornos.
-- Análisis detallado de diferencias: Genera mapas de diferencias visualmente interpretables, destacando áreas específicas que han cambiado.
+- Capacidad de redimensionar imágenes: Simplifica la comparación de imágenes con tamaños diferentes, ajustándolas automáticamente.
+
 
 Contras:
 
-- Limitaciones en análisis de precisión: No es ideal para detectar diferencias extremadamente pequeñas en imágenes de alta resolución.
-- Documentación limitada: Comparada con otras herramientas, la documentación es básica y podría requerir investigación adicional para implementar configuraciones avanzadas.
-- Escalabilidad limitada: Puede ser ineficiente al comparar un gran número de imágenes o en escenarios de integración continua con alta carga.
+- Documentación limitada: Comparada con otras herramientas, la documentación es básica y requiere de investigaciones adicional para implementar configuraciones avanzadas.
+- Falta de interfaz síncrona para resultados inmediatos: No ofrece una forma de realizar comparaciones de imágenes y obtener resultados sincrónicamente.
 
 
 ### PixelMatch
 
 Pros:
 - Alta precisión: Diseñado para comparaciones pixel a pixel, ideal para detectar diferencias mínimas entre imágenes.
-- Compatible con flujos de trabajo modernos: Funciona bien en integraciones con frameworks de frontend y herramientas de testing como Puppeteer o Cypress.
-- Configuración sencilla: Es fácil de implementar y utilizar, especialmente en proyectos donde ya se maneja Canvas o imágenes como parte del flujo de trabajo.
+- Configuración sencilla: Es fácil de implementar y utilizar
 
 Contras:
 
 - Limitación en visualización: Aunque detecta diferencias pixel a pixel, su salida visual es menos descriptiva que la de Resemble.js.
 - Menos personalización: No tiene tantas opciones configurables para tolerancia u otros ajustes como Resemble.js.
-- No destaca áreas específicas: A diferencia de Resemble.js, no identifica de forma nativa regiones específicas del cambio, sino que se basa en la comparación de píxeles global.
+- Incapacidad para redimensionar imágenes: No incluye la función de redimensionamiento automático, lo que puede complicar la comparación de imágenes de diferentes tamaños.
 
 
 ## Enlace video
