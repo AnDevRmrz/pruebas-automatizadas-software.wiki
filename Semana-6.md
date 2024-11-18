@@ -224,7 +224,7 @@ Issue 4: [Issue_4_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas
 
 Issue 5: [Issue_5_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/39)
 
-Issue 6: [Issue_6_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/40)
+Issue 6: [Issue_6_pruebas_regresion_visual](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/44)
 ## Herramientas
 
 En la wiki del repo se describen los pros y contras de las dos herramientas utilizadas para las pruebas de regresión visual. Los pros/contras deben ser coherentes con las características de las herramientas. [10 puntos]
