@@ -403,3 +403,16 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 * **Descripción**: Se crea una Page y se elimina de forma exitosa desde la lista de pages.
 
 * **Funcionalidad asociada**: Page
+
+## Issues
+
+Se reportan, en el sistema de registro de incidencias, por lo menos 10 defectos por manejo de datos inválidos. [20 puntos]
+
+
+* Issue 1:
+
+* Issue 1:
+* Issue 1:
+* Issue 1:
+* Issue 1:
+* Issue 1:
