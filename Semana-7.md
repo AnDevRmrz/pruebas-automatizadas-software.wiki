@@ -1,0 +1,315 @@
+# Introducción
+
+A continuación se describen los resultados obtenidos de la semana 6 separados por:
+1. Listado de funcionalidades: Cada funcionalidad debe tener, como mínimo, una descripción.
+2. Escenarios seleccionados para pruebas: Cada escenario debe tener, por lo menos, un identificador único, una descripción, y la funcionalidad asociada, 120 en total.
+3. Decision de eleccion de herramienta.
+4. Issues
+
+## Funcionalidades
+
+### Funcionalidad 1: Pages
+
+
+Descripción: La funcionalidad de Page Management permite la creación, edición, previsualización, filtrado y eliminación de páginas dentro del sistema de administración de contenido (CMS). Con esta funcionalidad, los usuarios pueden gestionar páginas para su sitio web, ya sea creando contenido nuevo, actualizando información existente o filtrando y organizando el contenido en draft, publicado o destacado.
+
+Usos:
+
+* Crear Página: Permite a los usuarios crear una nueva página ingresando un título y una descripción. Una vez creada, la página aparece en el listado con su estado (por ejemplo, draft, published o scheduled).
+
+* Editar Página: Proporciona la capacidad de editar páginas ya existentes, permitiendo modificar el título y la descripción. Los cambios realizados se reflejan en el listado de páginas.
+
+* Previsualizar Página: Los usuarios pueden ver una vista previa de cómo se vería la página cuando esté publicada en el sitio, lo cual es útil para verificar el diseño y el contenido desde la perspectiva de un usuario final.
+
+* Filtrar Páginas: Permite aplicar filtros al listado de páginas, como mostrar solo páginas en draft, publicadas o destacadas. Los filtros adicionales incluyen el tipo de acceso (público, solo para miembros, solo para miembros de pago) y el autor de la página.
+
+* Eliminar Página: Los usuarios pueden eliminar una página del listado de manera definitiva. Esta acción asegura que el contenido no deseado o antiguo sea removido del sitio.
+
+* Publicar Página: Una vez que una página está lista, el usuario puede publicarla, lo que hace que el contenido esté disponible para los visitantes del sitio.
+
+### Funcionalidad 2: Posts
+
+
+Descripción: La funcionalidad de Post Management permite a los usuarios crear, editar, previsualizar, filtrar y eliminar publicaciones en un sitio web. Este sistema de gestión es esencial para organizar y controlar el contenido que será visible para los visitantes del sitio, brindando opciones para programar, destacar y establecer el acceso a las publicaciones según diferentes niveles de visibilidad y autoría.
+
+Usos:
+
+* Crear Publicación: Permite a los usuarios iniciar una nueva publicación ingresando un título y el contenido. Esta publicación puede guardarse en modo draft o publicarse directamente para que esté visible en el sitio.
+
+* Editar Publicación: Brinda la capacidad de modificar una publicación existente, permitiendo cambiar el título, contenido, etiquetas y configuración de acceso. Los cambios se reflejan inmediatamente en el listado de publicaciones.
+
+* Previsualizar Publicación: Los usuarios pueden ver una vista previa de cómo se verá la publicación en el sitio, permitiendo verificar la apariencia y el contenido desde la perspectiva de un usuario final antes de publicar.
+
+* Filtrar Publicaciones: Ofrece varios filtros para organizar el listado de publicaciones, tales como mostrar solo borradores, publicaciones destacadas o publicaciones programadas. Los filtros adicionales incluyen el acceso (público, solo para miembros, solo para miembros de pago), autor y etiquetas.
+
+* Eliminar Publicación: Permite al usuario eliminar una publicación, asegurando que contenido obsoleto o innecesario ya no esté disponible en el sitio.
+
+* Publicar o Programar Publicación: Los usuarios pueden publicar una entrada inmediatamente o programarla para que se publique en una fecha y hora específicas. Esta opción es útil para planificar la visibilidad del contenido.
+
+* Configurar Acceso y Características Adicionales: En la configuración de cada publicación, los usuarios pueden definir el acceso, asignar etiquetas, añadir imágenes destacadas y ajustar opciones avanzadas como inyección de código o metadatos para SEO y tarjetas de redes sociales.
+
+### Funcionalidad 3: Tags
+
+Descripción: La funcionalidad de Tag Management permite a los usuarios organizar y categorizar el contenido mediante el uso de etiquetas (tags). Estas etiquetas pueden ser públicas, visibles para todos los visitantes, o internas, usadas solo para la organización interna del sitio. Los usuarios pueden personalizar cada etiqueta con colores, imágenes y configuraciones avanzadas de metadatos y tarjetas de redes sociales para mejorar la visibilidad en motores de búsqueda y redes sociales.
+
+Usos:
+
+* Crear Nueva Etiqueta: Permite crear una etiqueta nueva, asignándole un nombre, color, imagen, y descripción. Los usuarios pueden establecer si la etiqueta será pública o interna según sus necesidades de organización de contenido.
+
+* Editar Etiqueta: Los usuarios pueden modificar etiquetas existentes, cambiando detalles como el nombre, el color, la imagen, el slug (URL amigable) y la descripción. Esta flexibilidad permite actualizar y mantener la estructura de etiquetas de manera organizada.
+
+* Organizar Publicaciones por Etiquetas: Las etiquetas se pueden asignar a publicaciones específicas para clasificarlas en el sitio. Esto facilita que los visitantes encuentren contenido relacionado o específico mediante filtros basados en etiquetas.
+
+* Configurar Metadatos y Tarjetas Sociales: Cada etiqueta cuenta con opciones de personalización avanzada para SEO y redes sociales, como metadatos, configuración de tarjeta para Facebook y otras redes sociales, e inyección de código. Esto permite mejorar la visibilidad y el atractivo del contenido en diferentes plataformas.
+
+* Visualizar y Gestionar Listado de Etiquetas: Los usuarios pueden ver todas las etiquetas creadas en un listado que muestra el nombre, el slug y la cantidad de publicaciones asociadas a cada etiqueta. Esto facilita la revisión rápida y la gestión de las etiquetas aplicadas en el contenido del sitio.
+
+### Funcionalidad 4: Members
+
+Descripción: La funcionalidad de Member Management permite a los administradores gestionar los suscriptores del sitio, creando y organizando listas de miembros que pueden suscribirse a contenidos y recibir newsletters. Esta herramienta es clave para desarrollar y retener una audiencia, permitiendo enviar contenido exclusivo a los miembros y controlar su participación en el sitio.
+
+Usos:
+
+* Agregar Nuevo Miembro: Permite añadir manualmente un nuevo miembro proporcionando su nombre, correo electrónico y etiquetas personalizadas para una mejor organización. Los administradores también pueden agregar notas internas para cada miembro.
+
+* Gestionar Suscripciones a Newsletters: Los administradores pueden activar o desactivar la suscripción de cada miembro a las newsletters, controlando si recibirán o no correos electrónicos de actualización.
+
+* Filtrar y Buscar Miembros: La herramienta ofrece una amplia variedad de filtros para organizar y segmentar a los miembros. Los filtros incluyen parámetros como nombre, correo, fecha de suscripción, última vez que se vio, tasa de apertura de correos, y más, facilitando la segmentación y análisis de la audiencia.
+
+* Editar Información del Miembro: Permite actualizar la información básica de un miembro, como su nombre, correo y etiquetas. Los administradores también pueden ver la actividad del miembro, como el historial de engagement y la información de suscripción.
+
+* Importar y Exportar Miembros: Los administradores pueden importar listas de miembros desde un archivo CSV o exportar la lista completa para integrarla con otras herramientas de marketing o análisis.
+
+* Funciones Avanzadas de Gestión: Opciones avanzadas permiten impersonar al miembro, cerrar sesión en todos los dispositivos o eliminarlo completamente de la base de datos de suscriptores.
+
+* Análisis de Engagement: Muestra estadísticas de interacción con los correos, como la tasa de apertura y clics, para evaluar la efectividad de las campañas de email y el engagement de cada miembro.
+
+### Funcionalidad 5: Settings
+
+**Descripción:** La sección de **Settings** en Ghost permite a los administradores configurar y personalizar los aspectos esenciales del sitio web. Esta área facilita la administración de la identidad del sitio, el diseño, el acceso de los miembros y las integraciones avanzadas con otras herramientas.
+
+**Usos:**
+
+- **Configuración Básica:**
+  - **Title & Description:** Establece el título y la descripción del sitio, visibles en motores de búsqueda y navegadores.
+  - **Site Timezone:** Configura la zona horaria del sitio para que las publicaciones reflejen la fecha y hora correctas.
+  - **Publication Language:** Selecciona el idioma principal del sitio para mejorar la accesibilidad y el SEO.
+  - **Meta Data:** Proporciona información adicional para motores de búsqueda, optimizando la visibilidad en Google.
+
+- **Personalización del Sitio:**
+  - **Design & Branding:** Permite personalizar la apariencia del sitio, incluyendo temas, colores y el logo, para alinear el diseño con la marca.
+  - **Navigation:** Configura menús primarios y secundarios para facilitar la navegación de los usuarios.
+  - **Announcement Bar:** Destaca mensajes importantes o promociones en la parte superior del sitio.
+
+- **Membresías:**
+  - **Portal Settings:** Personaliza el flujo de registro y suscripción de los miembros, permitiendo una experiencia de usuario amigable.
+  - **Access:** Define las opciones de acceso y suscripción, incluyendo quién puede registrarse y el nivel de acceso a los contenidos.
+  - **Tiers:** Configura planes de suscripción con precios personalizados, y utiliza **Stripe** para procesar pagos de membresía.
+  - **Analytics:** Activa el seguimiento de datos como aperturas de correos y clics en enlaces para entender el engagement de los miembros.
+
+- **Crecimiento:**
+  - **Recommendations:** Permite recomendar publicaciones a la audiencia y recibir recomendaciones de otros sitios.
+  - **Embeddable Signup Form:** Facilita el crecimiento de la audiencia mediante formularios de registro que pueden insertarse en cualquier parte de la web.
+
+- **Newsletters y Email:**
+  - **Newsletter Sending:** Activa el envío de newsletters y establece si los posts se enviarán por email a los suscriptores.
+  - **Default Recipients:** Configura los destinatarios predeterminados para cada nuevo contenido publicado.
+  - **Mailgun Integration:** Integra Mailgun para envíos masivos de correos, mejorando la capacidad de distribución de newsletters.
+
+- **Configuración Avanzada:**
+  - **Integrations:** Conecta el sitio con aplicaciones como **Zapier**, **Slack** y **Unsplash** para mejorar la funcionalidad y la automatización.
+  - **Migration Tools:** Permite importar y exportar contenido y suscriptores desde y hacia otras plataformas (ej. Substack, Medium, Mailchimp).
+  - **Code Injection:** Añade código personalizado en el sitio, ideal para rastreadores o personalización avanzada.
+  - **Labs:** Área para probar funciones experimentales de Ghost.
+  - **History:** Registra los eventos del sistema, útil para revisar cambios y actividades recientes.
+  - **Danger Zone:** Opción para eliminar todo el contenido del sitio de forma permanente, útil en situaciones de reinicio completo.
+
+
+## Escenarios de pruebas - Playwright
+
+Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas. Se debe evidenciar en la descripción que se usan las tres estrategias solicitadas: pool de datos a-priori, pool de datos (pseudo) aleatorio dinámico y escenario aleatorio. [20 puntos]
+
+** Escenarios de prueba - Estrategia Datos Aleatorios
+
+Los datos se colocaron con la libreria de Faker de javascript.
+
+### Escenario Prueba 31:
+
+* **Id**: 031 - Create Page Valid Data
+
+* **Descripción**: Crear una page incluyendo el título y el contenido con datos validos. El page será publicado y se podrá ver en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 32:
+
+* **Id**: 032 - Create Page Invalid Data
+
+* **Descripción**: Crear una Page con datos invalidos incluyendo el título y el contenido. El titulo excede los 255 caracteres permitidos por ghost. La Page no podrá será publicada.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 33:
+
+* **Id**: 033 - Edit Page Valid Data
+
+* **Descripción**: Editar una page cambiando el título y el contenido. La page será editada y se podrá ver actualizada en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 34:
+
+* **Id**: 034 - Edit Page Invalid Data
+
+* **Descripción**: Editar una page cambiando el título y el contenido. El nuevo titulo excede los 255 caracteres permitidos y por lo tanto, La page no será editada.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 35:
+
+* **Id**: 035 - Preview Page Valid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título y la descripción se encuentran.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 36:
+
+* **Id**: 036 - Preview Page with Button Valid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el boton con nombre que lleva a una nueva url, se encuentran.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 37:
+
+* **Id**: 037 - Preview Page with Button Invalid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el botón con nombre que lleva a una nueva url, se encuentran. Sin embargo, la url del boton no se coloca en formato de URL y ghost no muestra un error por esto.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 38:
+
+* **Id**: 038 - Filter Draft Page Valid Data
+
+* **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 39:
+
+* **Id**: 039 - Filter Draft Page Invalid Data
+
+* **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages. Sin embargo, la página al salir y no guardar se deja con el título que excede los 255 caracteres y ghost no arroja un error de longitud de título sino de no guardar cambios.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 40:
+
+* **Id**: 040 - Delete Page
+
+* **Descripción**: Se crea una Page y se elimina de forma exitosa desde la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+** Escenarios de prueba - Estrategia pool de datos (pseudo) aleatorio dinámico 
+
+Para el pool de datos a priori se usaron los datos hechos desde mockaroo donde se observan para cada feature las siguientes columnas:
+
+* Post: 
+
+* Page: ENDPOINT GET - https://my.api.mockaroo.com/page.json?key=c9aaf1c0
+
+![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
+
+* Tag:
+* Member:
+* Settings:
+
+
+### Escenario Prueba 41:
+
+* **Id**: 041 - Create Page Valid Data
+
+* **Descripción**: Crear una page incluyendo el título y el contenido con datos validos. El page será publicado y se podrá ver en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 42:
+
+* **Id**: 042 - Create Page Invalid Data
+
+* **Descripción**: Crear una Page con datos invalidos incluyendo el título y el contenido. El titulo excede los 255 caracteres permitidos por ghost. La Page no podrá será publicada.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 43:
+
+* **Id**: 043 - Edit Page Valid Data
+
+* **Descripción**: Editar una page cambiando el título y el contenido. La page será editada y se podrá ver actualizada en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 44:
+
+* **Id**: 044 - Edit Page Invalid Data
+
+* **Descripción**: Editar una page cambiando el título y el contenido. El nuevo titulo excede los 255 caracteres permitidos y por lo tanto, La page no será editada.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 45:
+
+* **Id**: 045 - Preview Page Valid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título y la descripción se encuentran.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 46:
+
+* **Id**: 046 - Preview Page with Button Valid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el boton con nombre que lleva a una nueva url, se encuentran.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 47:
+
+* **Id**: 047 - Preview Page with Button Invalid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el botón con nombre que lleva a una nueva url, se encuentran. Sin embargo, la url del boton no se coloca en formato de URL y ghost no muestra un error por esto.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 48:
+
+* **Id**: 048 - Filter Draft Page Valid Data
+
+* **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 49:
+
+* **Id**: 049 - Filter Draft Page Invalid Data
+
+* **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages. Sin embargo, la página al salir y no guardar se deja con el título que excede los 255 caracteres y ghost no arroja un error de longitud de título sino de no guardar cambios.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 50:
+
+* **Id**: 050 - Delete Page
+
+* **Descripción**: Se crea una Page y se elimina de forma exitosa desde la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+** Escenarios de prueba - pool de datos a-priori
+
+
+
+** Escenarios de prueba - Estrategia pool de datos a-priori
