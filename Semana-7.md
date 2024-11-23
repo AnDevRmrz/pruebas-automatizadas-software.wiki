@@ -416,8 +416,8 @@ Playwright lo destacamos por su compatibilidad con múltiples navegadores y su c
 
 Se reportan, en el sistema de registro de incidencias, por lo menos 10 defectos por manejo de datos inválidos. [20 puntos]
 
-* Issue 1:
-* Issue 2:
+* Issue 1: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/51
+* Issue 2: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/52
 * Issue 3:
 * Issue 4:
 * Issue 5:
