@@ -129,7 +129,7 @@ Usos:
 
 Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas. Se debe evidenciar en la descripción que se usan las tres estrategias solicitadas: pool de datos a-priori, pool de datos (pseudo) aleatorio dinámico y escenario aleatorio. [20 puntos]
 
-** Escenarios de prueba - Estrategia Datos Aleatorios
+## Escenarios de prueba - Estrategia Datos Aleatorios
 
 Los datos se colocaron con la libreria de Faker de javascript.
 
@@ -213,9 +213,9 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 * **Funcionalidad asociada**: Page
 
-** Escenarios de prueba - Estrategia pool de datos (pseudo) aleatorio dinámico 
+## Escenarios de prueba - Estrategia pool de datos (pseudo) aleatorio dinámico 
 
-Para el pool de datos a priori se usaron los datos hechos desde mockaroo donde se observan para cada feature las siguientes columnas:
+Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos hechos desde mockaroo, y se conectaron a la API gratuita de mockaroo por el endpoint GET, donde se observan para cada feature las siguientes columnas:
 
 * Post: 
 
@@ -308,8 +308,98 @@ Para el pool de datos a priori se usaron los datos hechos desde mockaroo donde s
 
 * **Funcionalidad asociada**: Page
 
-** Escenarios de prueba - pool de datos a-priori
+## Escenarios de prueba - Estrategia pool de datos a-priori
+
+Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se descargaron en formato JSON en la carpeta del repositorio "data", donde se observan para cada feature las siguientes columnas:
+
+* Post: 
+
+* Page: data/page.json
+
+![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
+
+* Tag:
+* Member:
+* Settings:
 
 
 
-** Escenarios de prueba - Estrategia pool de datos a-priori
+### Escenario Prueba 51:
+
+* **Id**: 051 - Create Page Valid Data
+
+* **Descripción**: Crear una page incluyendo el título y el contenido con datos validos. El page será publicado y se podrá ver en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 52:
+
+* **Id**: 052 - Create Page Invalid Data
+
+* **Descripción**: Crear una Page con datos invalidos incluyendo el título y el contenido. El titulo excede los 255 caracteres permitidos por ghost. La Page no podrá será publicada.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 53:
+
+* **Id**: 053 - Edit Page Valid Data
+
+* **Descripción**: Editar una page cambiando el título y el contenido. La page será editada y se podrá ver actualizada en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 54:
+
+* **Id**: 054 - Edit Page Invalid Data
+
+* **Descripción**: Editar una page cambiando el título y el contenido. El nuevo titulo excede los 255 caracteres permitidos y por lo tanto, La page no será editada.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 55:
+
+* **Id**: 055 - Preview Page Valid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título y la descripción se encuentran.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 56:
+
+* **Id**: 056 - Preview Page with Button Valid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el boton con nombre que lleva a una nueva url, se encuentran.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 57:
+
+* **Id**: 057 - Preview Page with Button Invalid Data
+
+* **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el botón con nombre que lleva a una nueva url, se encuentran. Sin embargo, la url del boton no se coloca en formato de URL y ghost no muestra un error por esto.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 48:
+
+* **Id**: 058 - Filter Draft Page Valid Data
+
+* **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 59:
+
+* **Id**: 059 - Filter Draft Page Invalid Data
+
+* **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages. Sin embargo, la página al salir y no guardar se deja con el título que excede los 255 caracteres y ghost no arroja un error de longitud de título sino de no guardar cambios.
+
+* **Funcionalidad asociada**: Page
+
+### Escenario Prueba 60:
+
+* **Id**: 060 - Delete Page
+
+* **Descripción**: Se crea una Page y se elimina de forma exitosa desde la lista de pages.
+
+* **Funcionalidad asociada**: Page
