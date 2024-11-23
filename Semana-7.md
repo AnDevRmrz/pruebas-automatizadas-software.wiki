@@ -408,11 +408,13 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 Se reportan, en el sistema de registro de incidencias, por lo menos 10 defectos por manejo de datos inválidos. [20 puntos]
 
-
 * Issue 1:
-
-* Issue 1:
-* Issue 1:
-* Issue 1:
-* Issue 1:
-* Issue 1:
+* Issue 2:
+* Issue 3:
+* Issue 4:
+* Issue 5:
+* Issue 6:
+* Issue 7:
+* Issue 8:
+* Issue 9:
+* Issue 10:
