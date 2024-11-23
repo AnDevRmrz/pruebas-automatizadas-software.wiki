@@ -1067,7 +1067,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Page
 
-### Escenario Prueba ##:
+### Escenario Prueba 61:
 
 * **Id**: 061 - Create Tag - Random Data
 
@@ -1075,7 +1075,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 62:
 
 * **Id**: 062 - Create Tag - Pseudo Random Data Pool
 
@@ -1083,7 +1083,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 63:
 
 * **Id**: 063 - Create Tag - A-priori Data Pool
 
@@ -1091,7 +1091,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 64:
 
 * **Id**: 064 - Edit Tag - Random Data
 
@@ -1099,7 +1099,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 65:
 
 * **Id**: 065 - Edit Tag - Pseudo Random Data Pool
 
@@ -1107,7 +1107,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 66:
 
 * **Id**: 066 - Edit Tag - A-priori Data Pool
 
@@ -1115,7 +1115,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 67:
 
 * **Id**: 067 - Delete Tag - Random Data
 
@@ -1123,7 +1123,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 68:
 
 * **Id**: 068 - Delete Tag - Pseudo Random Data Pool
 
@@ -1131,7 +1131,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 69:
 
 * **Id**: 069 - Delete Tag - A-priori Data Pool
 
@@ -1139,7 +1139,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 70:
 
 * **Id**: 070 - Create Tag With Metadata - Random Data
 
@@ -1147,7 +1147,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 71:
 
 * **Id**: 071 - Create Tag With Metadata - Pseudo Random Data Pool
 
@@ -1155,7 +1155,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 72:
 
 * **Id**: 072 - Create Tag With Metadata - A-priori Data Pool
 
@@ -1163,7 +1163,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 73:
 
 * **Id**: 073 - Create Tag With X Card - Random Data
 
@@ -1171,7 +1171,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 74:
 
 * **Id**: 074 - Create Tag With X Card - Pseudo Random Data Pool
 
@@ -1179,7 +1179,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 75:
 
 * **Id**: 075 - Create Tag With X Card - A-priori Data Pool
 
@@ -1187,7 +1187,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Tags
 
-### Escenario Prueba ##:
+### Escenario Prueba 76:
 
 * **Id**: 076 - Settings - Set General Title and Description - Random Data
 
@@ -1195,7 +1195,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 77:
 
 * **Id**: 077 - Settings - Set General Title and Description - Pseudo Random Data Pool
 
@@ -1203,7 +1203,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 78:
 
 * **Id**: 078 - Settings - Set General Title and Description - A-priori Data Pool
 
@@ -1211,7 +1211,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 79:
 
 * **Id**: 079 - Settings - Set General Language - Random Data
 
@@ -1219,7 +1219,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 80:
 
 * **Id**: 080 - Settings - Set General Language - Pseudo Random Data Pool
 
@@ -1227,7 +1227,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 81:
 
 * **Id**: 081 - Settings - Set General Language - A-priori Data Pool
 
@@ -1235,7 +1235,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 82:
 
 * **Id**: 082 - Settings -Edit Meta Data - Random Data
 
@@ -1243,7 +1243,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 83:
 
 * **Id**: 083 - Settings - Edit Meta Data - Pseudo Random Data Pool
 
@@ -1251,7 +1251,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 84:
 
 * **Id**: 084 - Settings - Edit Meta Data - A-priori Data Pool
 
@@ -1259,7 +1259,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 85:
 
 * **Id**: 085 - Settings -Edit X Card Data - Random Data
 
@@ -1267,7 +1267,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 86:
 
 * **Id**: 086 - Settings - Edit X Card Data - Pseudo Random Data Pool
 
@@ -1275,7 +1275,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 87:
 
 * **Id**: 087 - Settings - Edit X Card Data - A-priori Data Pool
 
@@ -1283,7 +1283,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 88:
 
 * **Id**: 088 - Settings -Edit Facebook Data - Random Data
 
@@ -1291,7 +1291,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 89:
 
 * **Id**: 089 - Settings - Edit Facebook Data - Pseudo Random Data Pool
 
@@ -1299,13 +1299,15 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
-### Escenario Prueba ##:
+### Escenario Prueba 90:
 
 * **Id**: 090 - Settings - Edit Facebook Data - A-priori Data Pool
 
 * **Descripción**: Cambia la información de la cuenta de facebook asociada a esta instalación de ghost. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
 
 * **Funcionalidad asociada**: Settings
+
+
 
 ## Playwright
 
