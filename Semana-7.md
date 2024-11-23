@@ -404,6 +404,14 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Page
 
+## Playwright
+
+Hemos optado por utilizar exclusivamente Playwright como herramienta de automatización debido a su flexibilidad y capacidad para manejar las funcionalidades específicas de cada componente del código que deseamos probar. En comparación con Kraken, Playwright nos ofrece una mayor libertad para implementar escenarios de prueba más detallados y personalizados. Además, la adopción del patrón Page Object facilita significativamente la gestión del código, mejorando su escalabilidad y manteniendo una estructura clara y reutilizable en nuestras pruebas automatizadas.
+
+Playwright lo destacamos por su compatibilidad con múltiples navegadores y su capacidad para ejecutar pruebas de manera confiable, lo que lo convierte en una herramienta ideal. Su soporte para la creación de pruebas y su amplia documentación también contribuyen a reducir la curva de aprendizaje y permiten un desarrollo más ágil del framework de pruebas. Estas características nos brindan no solo una mayor robustez en la automatización, sino también la posibilidad de integrar de forma eficiente las pruebas en nuestro flujo de desarrollo continuo (CI/CD).
+
+
+
 ## Issues
 
 Se reportan, en el sistema de registro de incidencias, por lo menos 10 defectos por manejo de datos inválidos. [20 puntos]
