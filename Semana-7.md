@@ -1067,89 +1067,245 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Page
 
+### Escenario Prueba ##:
 
+* **Id**: 061 - Create Tag - Random Data
 
+* **Descripción**: Crea un tag ingresando su nombre, slug, descripción y un color. Los inputs se resuelven utilizando datos aleatorios con faker js.
 
+* **Funcionalidad asociada**: Tags
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 062 - Create Tag - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un tag ingresando su nombre, slug, descripción y un color. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
 
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Tags
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 063 - Create Tag - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un tag ingresando su nombre, slug, descripción y un color. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
 
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Tags
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 064 - Edit Tag - Random Data
 
-* **Descripción**: 
+* **Descripción**: Este escenario primero crea un tag ingresando su nombre, slug, descripción y un color. Luego, actualiza todos estos valores por unos nuevos. Al final, se valida que todo haya sido guardado correctamente. Los inputs se resuelven utilizando datos aleatorios con faker js.
 
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Tags
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 065 - Edit Tag - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Este escenario primero crea un tag ingresando su nombre, slug, descripción y un color. Luego, actualiza todos estos valores por unos nuevos. Al final, se valida que todo haya sido guardado correctamente. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
 
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Tags
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 066 - Edit Tag - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Este escenario primero crea un tag ingresando su nombre, slug, descripción y un color. Luego, actualiza todos estos valores por unos nuevos. Al final, se valida que todo haya sido guardado correctamente. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Tags
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 067 - Delete Tag - Random Data
 
-* **Descripción**: 
+* **Descripción**: La idea es crear un tag con los datos necesarios para luego eliminarlo. La validación se realiza en la lista de tags, revisando que el tag ya no existe. Los inputs se resuelven utilizando datos aleatorios con faker js.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 068 - Delete Tag - Pseudo Random Data Pool
+
+* **Descripción**: La idea es crear un tag con los datos necesarios para luego eliminarlo. La validación se realiza en la lista de tags, revisando que el tag ya no existe. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
+
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 069 - Delete Tag - A-priori Data Pool
+
+* **Descripción**: La idea es crear un tag con los datos necesarios para luego eliminarlo. La validación se realiza en la lista de tags, revisando que el tag ya no existe. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
+
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 070 - Create Tag With Metadata - Random Data
+
+* **Descripción**: Este escenario consiste en crear un tag ingresando la información de Meta. Igualmente, se valida que dicho tag haya sido creaado correctamente. Los inputs se resuelven utilizando datos aleatorios con faker js.
+
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 071 - Create Tag With Metadata - Pseudo Random Data Pool
+
+* **Descripción**: Este escenario consiste en crear un tag ingresando la información de Meta. Igualmente, se valida que dicho tag haya sido creaado correctamente. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
+
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 072 - Create Tag With Metadata - A-priori Data Pool
+
+* **Descripción**: Este escenario consiste en crear un tag ingresando la información de Meta. Igualmente, se valida que dicho tag haya sido creaado correctamente. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
+
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 073 - Create Tag With X Card - Random Data
+
+* **Descripción**: Este escenario consiste en crear un tag ingresando la información de X (red social). Igualmente, se valida que dicho tag haya sido creaado correctamente. Los inputs se resuelven utilizando datos aleatorios con faker js.
+
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 074 - Create Tag With X Card - Pseudo Random Data Pool
+
+* **Descripción**: Este escenario consiste en crear un tag ingresando la información de X (red social). Igualmente, se valida que dicho tag haya sido creaado correctamente. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
+
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 075 - Create Tag With X Card - A-priori Data Pool
+
+* **Descripción**: Este escenario consiste en crear un tag ingresando la información de X (red social). Igualmente, se valida que dicho tag haya sido creaado correctamente. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
+
+* **Funcionalidad asociada**: Tags
+
+### Escenario Prueba ##:
+
+* **Id**: 076 - Settings - Set General Title and Description - Random Data
+
+* **Descripción**: El objetivo es cambiar el título y la descripción general de ghost. Los inputs se resuelven utilizando datos aleatorios con faker js.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 077 - Settings - Set General Title and Description - Pseudo Random Data Pool
+
+* **Descripción**: El objetivo es cambiar el título y la descripción general de ghost. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 078 - Settings - Set General Title and Description - A-priori Data Pool
+
+* **Descripción**: El objetivo es cambiar el título y la descripción general de ghost. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 079 - Settings - Set General Language - Random Data
+
+* **Descripción**: La idea es cambiar el lenguaje general de todos los sitios o posts generados por ghost. Los inputs se resuelven utilizando datos aleatorios con faker js.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 080 - Settings - Set General Language - Pseudo Random Data Pool
+
+* **Descripción**: La idea es cambiar el lenguaje general de todos los sitios o posts generados por ghost. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 081 - Settings - Set General Language - A-priori Data Pool
+
+* **Descripción**: La idea es cambiar el lenguaje general de todos los sitios o posts generados por ghost. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 082 - Settings -Edit Meta Data - Random Data
+
+* **Descripción**: Se busca cambiar los datos de Meta para esta instalación de ghost. Los inputs se resuelven utilizando datos aleatorios con faker js.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 083 - Settings - Edit Meta Data - Pseudo Random Data Pool
+
+* **Descripción**: Se busca cambiar los datos de Meta para esta instalación de ghost. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 084 - Settings - Edit Meta Data - A-priori Data Pool
+
+* **Descripción**: Se busca cambiar los datos de Meta para esta instalación de ghost. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 085 - Settings -Edit X Card Data - Random Data
+
+* **Descripción**: Modifica los datos de la red social X para la instacia de ghost en ejecución. Los inputs se resuelven utilizando datos aleatorios con faker js.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 086 - Settings - Edit X Card Data - Pseudo Random Data Pool
+
+* **Descripción**: Modifica los datos de la red social X para la instacia de ghost en ejecución. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 087 - Settings - Edit X Card Data - A-priori Data Pool
+
+* **Descripción**: Modifica los datos de la red social X para la instacia de ghost en ejecución. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 088 - Settings -Edit Facebook Data - Random Data
+
+* **Descripción**: Cambia la información de la cuenta de facebook asociada a esta instalación de ghost. Los inputs se resuelven utilizando datos aleatorios con faker js.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 089 - Settings - Edit Facebook Data - Pseudo Random Data Pool
+
+* **Descripción**: Cambia la información de la cuenta de facebook asociada a esta instalación de ghost. Los inputs se resuelven utilizando un pool de datos pseudo-aleatorio dinámico con mockaroo schemas.
+
+* **Funcionalidad asociada**: Settings
+
+### Escenario Prueba ##:
+
+* **Id**: 090 - Settings - Edit Facebook Data - A-priori Data Pool
+
+* **Descripción**: Cambia la información de la cuenta de facebook asociada a esta instalación de ghost. Los inputs se resuelven utilizando un pool de datos a-priori generado por mockaroo.
+
+* **Funcionalidad asociada**: Settings
 
 ## Playwright
 
