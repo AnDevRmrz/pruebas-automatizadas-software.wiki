@@ -167,246 +167,245 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 * Settings:
 
 
-### Escenarios Prueba ##:
+### Escenarios Prueba 01:
 
-* **Id**: 001 - 
+* **Id**: 001 - createPostValidData
 
-* **Descripción**: 
+* **Descripción**: Se valida que con la información registrada en el post se pueda realizar la publicación del mismo.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 02:
 
-* **Id**: 002 - 
+* **Id**: 002 - createPostMinimumData
 
-* **Descripción**: 
+* **Descripción**: Se valida la creación de un post con la mínima información en título y contenido.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 02:
 
-* **Id**: 003 - 
+* **Id**: 003 - createPostExceedingLimits
 
-* **Descripción**: 
+* **Descripción**: Se valida si es posible realizar la creación del post con título y contenido de mas de 255 caracteres.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 04:
 
-* **Id**: 004 - 
+* **Id**: 004 - createPostOnlySpaces
 
-* **Descripción**: 
+* **Descripción**: Se valida si es posible realizar la creación de un post con espacios vacíos.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 05:
 
-* **Id**: 005 - 
+* **Id**: 005 - createPostSpecialCharacters
 
-* **Descripción**: 
+* **Descripción**: Se valida la creación de un post con título y contenido que contengan caracteres especiales.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 06:
 
-* **Id**: 006 - 
+* **Id**: 006 - editPostValidData
 
-* **Descripción**: 
+* **Descripción**: Se valida que sea posible realizar edit sobre un post ya creado.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 07:
 
-* **Id**: 007 - 
+* **Id**: 007 - editPostWithValidation
 
-* **Descripción**: 
+* **Descripción**: Se realiza validación de que un post pueda ser editado teniendo en cuenta que no se elimine lo que ya tiene contenido.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 08:
 
-* **Id**: 008 - 
+* **Id**: 008 - editPostExceedingLimits
 
-* **Descripción**: 
+* **Descripción**: Se valida la cantidad de caracteres no debe exceder el límite al momento de editar un post.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 09:
 
-* **Id**: 009 - 
+* **Id**: 009 - deleteNewlyCreatedPost
 
-* **Descripción**: 
+* **Descripción**: Se valida la eliminación de un post recien creado.
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
-### Escenario Prueba ##:
+### Escenario Prueba 10:
 
-* **Id**: 010 - 
+* **Id**: 010 - deletePublishedPost
 
-* **Descripción**: 
+* **Descripción**: Se valida la eliminación de un post ya creado con anterioridad
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**: Post
 
+### Escenarios Prueba 11:
 
-### Escenario Prueba ##:
+* **Id**: 011 - createPostValidData
 
-* **Id**: 011 - 
+* **Descripción**: Se valida que con la información registrada en el post se pueda realizar la publicación del mismo.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 12:
 
-### Escenario Prueba ##:
+* **Id**: 012 - createPostMinimumData
 
-* **Id**: 012 - 
+* **Descripción**: Se valida la creación de un post con la mínima información en título y contenido.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 13:
 
-### Escenario Prueba ##:
+* **Id**: 013 - createPostExceedingLimits
 
-* **Id**: 013 - 
+* **Descripción**: Se valida si es posible realizar la creación del post con título y contenido de mas de 255 caracteres.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 14:
 
-### Escenario Prueba ##:
+* **Id**: 014 - createPostOnlySpaces
 
-* **Id**: 014 - 
+* **Descripción**: Se valida si es posible realizar la creación de un post con espacios vacíos.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 15:
 
-### Escenario Prueba ##:
+* **Id**: 015 - createPostSpecialCharacters
 
-* **Id**: 015 - 
+* **Descripción**: Se valida la creación de un post con título y contenido que contengan caracteres especiales.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 16:
 
-### Escenario Prueba ##:
+* **Id**: 016 - editPostValidData
 
-* **Id**: 016 - 
+* **Descripción**: Se valida que sea posible realizar edit sobre un post ya creado.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 17:
 
-### Escenario Prueba ##:
+* **Id**: 017 - editPostWithValidation
 
-* **Id**: 017 - 
+* **Descripción**: Se realiza validación de que un post pueda ser editado teniendo en cuenta que no se elimine lo que ya tiene contenido.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 18:
 
-### Escenario Prueba ##:
+* **Id**: 018 - editPostExceedingLimits
 
-* **Id**: 018 - 
+* **Descripción**: Se valida la cantidad de caracteres no debe exceder el límite al momento de editar un post.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 19:
 
-### Escenario Prueba ##:
+* **Id**: 019 - deleteNewlyCreatedPost
 
-* **Id**: 019 - 
+* **Descripción**: Se valida la eliminación de un post recien creado.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**: 
+### Escenario Prueba 20:
 
-### Escenario Prueba ##:
+* **Id**: 020 - deletePublishedPost
 
-* **Id**: 020 - 
+* **Descripción**: Se valida la eliminación de un post ya creado con anterioridad
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenarios Prueba 21:
 
-### Escenario Prueba ##:
+* **Id**: 021 - createPostValidData
 
-* **Id**: 021 - 
+* **Descripción**: Se valida que con la información registrada en el post se pueda realizar la publicación del mismo.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 22:
 
-### Escenario Prueba ##:
+* **Id**: 022 - createPostMinimumData
 
-* **Id**: 022 - 
+* **Descripción**: Se valida la creación de un post con la mínima información en título y contenido.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 23:
 
-### Escenario Prueba ##:
+* **Id**: 023 - createPostExceedingLimits
 
-* **Id**: 023 - 
+* **Descripción**: Se valida si es posible realizar la creación del post con título y contenido de mas de 255 caracteres.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 24:
 
-### Escenario Prueba ##:
+* **Id**: 024 - createPostOnlySpaces
 
-* **Id**: 024 - 
+* **Descripción**: Se valida si es posible realizar la creación de un post con espacios vacíos.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 25:
 
-### Escenario Prueba ##:
+* **Id**: 025 - createPostSpecialCharacters
 
-* **Id**: 025 - 
+* **Descripción**: Se valida la creación de un post con título y contenido que contengan caracteres especiales.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 26:
 
-### Escenario Prueba ##:
+* **Id**: 026 - editPostValidData
 
-* **Id**: 026 - 
+* **Descripción**: Se valida que sea posible realizar edit sobre un post ya creado.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 27:
 
-### Escenario Prueba ##:
+* **Id**: 027 - editPostWithValidation
 
-* **Id**: 027 - 
+* **Descripción**: Se realiza validación de que un post pueda ser editado teniendo en cuenta que no se elimine lo que ya tiene contenido.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 28:
 
-### Escenario Prueba ##:
+* **Id**: 028 - editPostExceedingLimits
 
-* **Id**: 028 - 
+* **Descripción**: Se valida la cantidad de caracteres no debe exceder el límite al momento de editar un post.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 29:
 
-### Escenario Prueba ##:
+* **Id**: 029 - deleteNewlyCreatedPost
 
-* **Id**: 029 - 
+* **Descripción**: Se valida la eliminación de un post recien creado.
 
-* **Descripción**: 
+* **Funcionalidad asociada**: Post
 
-* **Funcionalidad asociada**:
+### Escenario Prueba 30:
 
-### Escenario Prueba ##:
+* **Id**: 030 - deletePublishedPost
 
-* **Id**: 030 - 
+* **Descripción**: Se valida la eliminación de un post ya creado con anterioridad
 
-* **Descripción**: 
-
-* **Funcionalidad asociada**:
+* **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 31:
 
