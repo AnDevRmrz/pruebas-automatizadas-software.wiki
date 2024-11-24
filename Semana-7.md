@@ -247,7 +247,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Post
 
-### Escenarios Prueba 11:
+### Escenario Prueba 11:
 
 * **Id**: 011 - createPostValidData
 
@@ -327,7 +327,7 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Post
 
-### Escenarios Prueba 21:
+### Escenario Prueba 21:
 
 * **Id**: 021 - createPostValidData
 
