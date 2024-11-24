@@ -903,7 +903,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 091 - Create Member - Random Data
 
-* **Descripción**: Crea un member ingresando su nombre y correo. El objetivo es poder ver el member recién creado en el listado de members.
+* **Descripción**: Crea un member ingresando su nombre, correo, label y nota. El objetivo es poder ver el member recién creado en el listado de members.
 
 * **Funcionalidad asociada**: Members
 
@@ -911,7 +911,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 092 - Create Member - Pseudo Random Data Pool
 
-* **Descripción**: Crea un member ingresando su nombre y correo. El objetivo es poder ver el member recién creado en el listado de members.
+* **Descripción**: Crea un member ingresando su nombre, correo, label y nota. El objetivo es poder ver el member recién creado en el listado de members.
 
 * **Funcionalidad asociada**: Members
 
@@ -919,7 +919,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 093 - Create Member - A-priori Data Pool
 
-* **Descripción**: Crea un member ingresando su nombre y correo. El objetivo es poder ver el member recién creado en el listado de members.
+* **Descripción**: Crea un member ingresando su nombre, correo, label y nota. El objetivo es poder ver el member recién creado en el listado de members.
 
 * **Funcionalidad asociada**: Members
 
@@ -927,7 +927,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 094 - Create Member With Empty Email - Random Data
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro sin un valor para el correo electrónico. Debería mostrarse un error indicando que el correo es obligatorio y no debería aparecer un nuevo miembro con el nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members
 
@@ -935,7 +935,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 095 - Create Member With Empty Email - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro sin un valor para el correo electrónico. Debería mostrarse un error indicando que el correo es obligatorio y no debería aparecer un nuevo miembro con el nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members
 
@@ -943,7 +943,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 096 - Create Member With Empty Email - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro sin un valor para el correo electrónico. Debería mostrarse un error indicando que el correo es obligatorio y no debería aparecer un nuevo miembro con el nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -975,7 +975,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 100 - Create Member With Note Longer Than 500 Characters - Random Data
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando una nota con una longitud aleatoria superior a 500. Debería mostrarse un error indicando que la longitud de la nota no está dentro de los parámetros esperados y no debería aparecer un nuevo miembro con el correo y nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -984,7 +984,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 101 - Create Member With Note Longer Than 500 Characters - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando una nota con una longitud aleatoria superior a 500. Debería mostrarse un error indicando que la longitud de la nota no está dentro de los parámetros esperados y no debería aparecer un nuevo miembro con el correo y nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -992,7 +992,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 102 - Create Member With Note Longer Than 500 Characters - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando una nota con una longitud aleatoria superior a 500. Debería mostrarse un error indicando que la longitud de la nota no está dentro de los parámetros esperados y no debería aparecer un nuevo miembro con el correo y nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1000,7 +1000,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 103 - Create Member With Name Longer Than 191 Characters - Random Data
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando un nombre con una longitud aleatoria superior a 191. Debería mostrarse un error indicando que la longitud del nombre no está dentro de los parámetros esperados y no debería aparecer un nuevo miembro con el correo y nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1008,7 +1008,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 104 - Create Member With Name Longer Than 191 Characters - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando un nombre con una longitud aleatoria superior a 191. Debería mostrarse un error indicando que la longitud del nombre no está dentro de los parámetros esperados y no debería aparecer un nuevo miembro con el correo y nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1016,7 +1016,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 105 - Create Member With Name Longer Than 191 Characters - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando un nombre con una longitud aleatoria superior a 191. Debería mostrarse un error indicando que la longitud del nombre no está dentro de los parámetros esperados y no debería aparecer un nuevo miembro con el correo y nombre ingresado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1024,7 +1024,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 106 - Edit Member - Random Data
 
-* **Descripción**: Edita un member actualizando su nombre y correo. Los cambios deben verse reflejados en el listado de members.
+* **Descripción**: Edita un member actualizando su nombre, correo, label y nota. Los cambios deben verse reflejados en el listado de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1032,7 +1032,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 107 - Edit Member - Pseudo Random Data Pool
 
-* **Descripción**: Edita un member actualizando su nombre y correo. Los cambios deben verse reflejados en el listado de members.
+* **Descripción**: Edita un member actualizando su nombre, correo, label y nota. Los cambios deben verse reflejados en el listado de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1040,7 +1040,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 108 - Edit Member - A-priori Data Pool
 
-* **Descripción**: Edita un member actualizando su nombre y correo. Los cambios deben verse reflejados en el listado de members.
+* **Descripción**: Edita un member actualizando su nombre, correo, label y nota. Los cambios deben verse reflejados en el listado de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1048,7 +1048,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 109 - Edit Member With Empty Email - Random Data
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar sin pasar un valor para el correo electrónico. Debería mostrarse un error indicando que el correo es obligatorio y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1056,7 +1056,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 110 - Edit Member With Empty Email - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar sin pasar un valor para el correo electrónico. Debería mostrarse un error indicando que el correo es obligatorio y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1064,7 +1064,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 111 - Edit Member With Empty Email - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar sin pasar un valor para el correo electrónico. Debería mostrarse un error indicando que el correo es obligatorio y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1072,7 +1072,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 112 - Edit Member With Invalid Email - Random Data
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando un correo no válido. Debería mostrarse un error indicando que el correo es incorrecto y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1080,7 +1080,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 113 - Edit Member With Invalid Email - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando un correo no válido. Debería mostrarse un error indicando que el correo es incorrecto y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1088,7 +1088,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 114 - Edit Member With Invalid Email - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando un correo no válido. Debería mostrarse un error indicando que el correo es incorrecto y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1096,7 +1096,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 115 - Edit Member With Note Longer Than 500 Characters - Random Data
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando una nota con una longitud aleatoria superior a 500. Debería mostrarse un error indicando que la longitud de la nota no está dentro de los parámetros esperados y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1104,7 +1104,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 116 - Edit Member With Note Longer Than 500 Characters - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando una nota con una longitud aleatoria superior a 500. Debería mostrarse un error indicando que la longitud de la nota no está dentro de los parámetros esperados y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1112,7 +1112,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 117 - Edit Member With Note Longer Than 500 Characters - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando una nota con una longitud aleatoria superior a 500. Debería mostrarse un error indicando que la longitud de la nota no está dentro de los parámetros esperados y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1120,7 +1120,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 118 - Edit Member With Name Longer Than 191 Characters - Random Data
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando un nombre con una longitud aleatoria superior a 191. Debería mostrarse un error indicando que la longitud del nombre no está dentro de los parámetros esperados y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1128,7 +1128,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 119 - Edit Member With Name Longer Than 191 Characters - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando un nombre con una longitud aleatoria superior a 191. Debería mostrarse un error indicando que la longitud del nombre no está dentro de los parámetros esperados y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1136,7 +1136,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 120 - Edit Member With Name Longer Than 191 Characters - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member y luego lo intenta editar utilizando un nombre con una longitud aleatoria superior a 191. Debería mostrarse un error indicando que la longitud del nombre no está dentro de los parámetros esperados y no debería aparecer el member editado en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
