@@ -129,6 +129,8 @@ Usos:
 
 Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas. Se debe evidenciar en la descripción que se usan las tres estrategias solicitadas: pool de datos a-priori, pool de datos (pseudo) aleatorio dinámico y escenario aleatorio. [20 puntos]
 
+En el feature de pages se agrego un escenario de limpiar los datos antes de empezar con el siguiente pool, eliminando todas las paginas justo antes del comienzo de los escenarios restantes.
+
 ## Escenarios de prueba - Estrategia Datos Aleatorios
 
 Los datos se colocaron con la libreria de Faker de javascript.
