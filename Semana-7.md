@@ -1,6 +1,6 @@
 # Introducción
 
-A continuación se describen los resultados obtenidos de la semana 6 separados por:
+A continuación se describen los resultados obtenidos de la semana 7 separados por:
 1. Listado de funcionalidades: Cada funcionalidad debe tener, como mínimo, una descripción.
 2. Escenarios seleccionados para pruebas: Cada escenario debe tener, por lo menos, un identificador único, una descripción, y la funcionalidad asociada, 120 en total.
 3. Decision de eleccion de herramienta.
@@ -125,59 +125,51 @@ Usos:
   - **Danger Zone:** Opción para eliminar todo el contenido del sitio de forma permanente, útil en situaciones de reinicio completo.
 
 
-## Escenarios de pruebas - Playwright
+## Escenarios de pruebas
 
 Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas. Se debe evidenciar en la descripción que se usan las tres estrategias solicitadas: pool de datos a-priori, pool de datos (pseudo) aleatorio dinámico y escenario aleatorio. [20 puntos]
 
-En el feature de pages se agrego un escenario de limpiar los datos antes de empezar con el siguiente pool, eliminando todas las paginas justo antes del comienzo de los escenarios restantes.
+**Consideraciones:**
+- En el feature de pages se agrego un escenario de limpiar los datos antes de empezar con el siguiente pool, eliminando todas las paginas justo antes del comienzo de los escenarios restantes.
 
-## Escenarios de prueba - Estrategia Datos Aleatorios
+### Escenarios de prueba - Estrategia Datos Aleatorios
 
-Los datos se colocaron con la libreria de Faker de javascript.
+Los datos se generaron con la libreria de Faker de javascript.
 
-### Escenario Prueba ##:
 
-* **Id**: 0## - 
+### Escenarios de prueba - Estrategia pool de datos (pseudo) aleatorio dinámico 
 
-* **Descripción**: 
+Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos hechos desde mockaroo, y se conectaron a la API gratuita de mockaroo por el endpoint GET, donde se observan para cada feature las siguientes columnas:
 
-* **Funcionalidad asociada**: 
 
-### Escenario Prueba ##:
+* Post: 
 
-* **Id**: 0## - 
+* Page: ENDPOINT GET - https://my.api.mockaroo.com/page.json?key=c9aaf1c0
 
-* **Descripción**: 
+![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
 
-* **Funcionalidad asociada**: 
+* Tag:
+* Member:
+* Settings:
 
-### Escenario Prueba ##:
+### Escenarios de prueba - Estrategia pool de datos a-priori
 
-* **Id**: 0## - 
+Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se descargaron en formato JSON en la carpeta del repositorio "data", donde se observan para cada feature las siguientes columnas:
 
-* **Descripción**: 
+* Post: 
 
-* **Funcionalidad asociada**: 
+* Page: data/page.json
 
-### Escenario Prueba ##:
+![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
 
-* **Id**: 0## - 
+* Tag:
+* Member:
+* Settings:
 
-* **Descripción**: 
 
-* **Funcionalidad asociada**: 
+### Escenarios Prueba ##:
 
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
+* **Id**: 001 - 
 
 * **Descripción**: 
 
@@ -185,7 +177,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 002 - 
 
 * **Descripción**: 
 
@@ -193,7 +185,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 003 - 
 
 * **Descripción**: 
 
@@ -201,7 +193,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 004 - 
 
 * **Descripción**: 
 
@@ -209,7 +201,47 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 005 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 006 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 007 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 008 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 009 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 010 - 
 
 * **Descripción**: 
 
@@ -218,7 +250,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 011 - 
 
 * **Descripción**: 
 
@@ -226,7 +258,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 012 - 
 
 * **Descripción**: 
 
@@ -234,7 +266,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 013 - 
 
 * **Descripción**: 
 
@@ -242,7 +274,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 014 - 
 
 * **Descripción**: 
 
@@ -250,7 +282,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 015 - 
 
 * **Descripción**: 
 
@@ -258,7 +290,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 016 - 
 
 * **Descripción**: 
 
@@ -266,7 +298,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 017 - 
 
 * **Descripción**: 
 
@@ -274,7 +306,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 018 - 
 
 * **Descripción**: 
 
@@ -282,7 +314,7 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 019 - 
 
 * **Descripción**: 
 
@@ -290,12 +322,91 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 ### Escenario Prueba ##:
 
-* **Id**: 0## - 
+* **Id**: 020 - 
 
 * **Descripción**: 
 
-* **Funcionalidad asociada**: 
+* **Funcionalidad asociada**:
 
+### Escenario Prueba ##:
+
+* **Id**: 021 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 022 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 023 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 024 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 025 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 026 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 027 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 028 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 029 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
+
+### Escenario Prueba ##:
+
+* **Id**: 030 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**:
 
 ### Escenario Prueba 31:
 
@@ -377,275 +488,6 @@ Los datos se colocaron con la libreria de Faker de javascript.
 
 * **Funcionalidad asociada**: Page
 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-
-
-
-
-
-
-
-## Escenarios de prueba - Estrategia pool de datos (pseudo) aleatorio dinámico 
-
-Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos hechos desde mockaroo, y se conectaron a la API gratuita de mockaroo por el endpoint GET, donde se observan para cada feature las siguientes columnas:
-
-
-* Post: 
-
-* Page: ENDPOINT GET - https://my.api.mockaroo.com/page.json?key=c9aaf1c0
-
-![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
-
-* Tag:
-* Member:
-* Settings:
-
-
-
-
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-
 ### Escenario Prueba 41:
 
 * **Id**: 041 - Create Page Valid Data
@@ -725,269 +567,6 @@ Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos hechos de
 * **Descripción**: Se crea una Page y se elimina de forma exitosa desde la lista de pages.
 
 * **Funcionalidad asociada**: Page
-
-
-
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-## Escenarios de prueba - Estrategia pool de datos a-priori
-
-Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se descargaron en formato JSON en la carpeta del repositorio "data", donde se observan para cada feature las siguientes columnas:
-
-* Post: 
-
-* Page: data/page.json
-
-![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
-
-* Tag:
-* Member:
-* Settings:
-
-
-
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
-### Escenario Prueba ##:
-
-* **Id**: 0## - 
-
-* **Descripción**: 
-
-* **Funcionalidad asociada**: 
-
 
 ### Escenario Prueba 51:
 
@@ -1309,7 +888,246 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 
 * **Funcionalidad asociada**: Settings
 
+### Escenario Prueba ##:
 
+* **Id**: 091 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 092 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 093 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 094 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 095 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 096 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 097 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 098 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 099 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 100 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+
+### Escenario Prueba ##:
+
+* **Id**: 101 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 102 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 103 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 104 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 105 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 106 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 107 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 108 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 109 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 110 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 111 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 112 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 113 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 114 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 115 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 116 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 117 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 118 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 119 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
+
+### Escenario Prueba ##:
+
+* **Id**: 120 - 
+
+* **Descripción**: 
+
+* **Funcionalidad asociada**: 
 
 ## Playwright
 
