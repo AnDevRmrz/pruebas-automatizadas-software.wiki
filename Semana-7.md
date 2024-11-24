@@ -149,7 +149,11 @@ Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos generados
 
 * Tag:
 
-* Member: ENDPOINT GET - https://my.api.mockaroo.com/Member.json?key=a74153e0, https://my.api.mockaroo.com/MemberInvalidEmail.json?key=a74153e0, https://my.api.mockaroo.com/MemberLongNote.json?key=a74153e0, https://my.api.mockaroo.com/MemberLongName.json?key=a74153e0
+* Member: ENDPOINT GET 
+  - https://my.api.mockaroo.com/Member.json?key=a74153e0
+  - https://my.api.mockaroo.com/MemberInvalidEmail.json?key=a74153e0
+  - https://my.api.mockaroo.com/MemberLongNote.json?key=a74153e0
+  - https://my.api.mockaroo.com/MemberLongName.json?key=a74153e0
 ![image](https://github.com/user-attachments/assets/e26f3c15-daf2-4b79-8125-131e16ece63b)
 
 * Settings:
@@ -161,12 +165,15 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 * Post: 
 
 * Page: data/page.json
-
 ![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
 
 * Tag:
 
-* Member: data/member/member_data.json, data/member/member_invalid_email_data.json, data/member/member_long_name_data.json, data/member/member_long_note_data.json
+* Member: 
+  - data/member/member_data.json
+  - data/member/member_invalid_email_data.json
+  - data/member/member_long_name_data.json
+  - data/member/member_long_note_data.json
 ![image](https://github.com/user-attachments/assets/e26f3c15-daf2-4b79-8125-131e16ece63b)
 
 * Settings:
