@@ -903,7 +903,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 091 - Create Member - Random Data
 
-* **Descripción**: 
+* **Descripción**: Crea un member ingresando su nombre y correo. El objetivo es poder ver el member recién creado en el listado de members.
 
 * **Funcionalidad asociada**: Members
 
@@ -911,7 +911,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 092 - Create Member - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member ingresando su nombre y correo. El objetivo es poder ver el member recién creado en el listado de members.
 
 * **Funcionalidad asociada**: Members
 
@@ -919,7 +919,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 093 - Create Member - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Crea un member ingresando su nombre y correo. El objetivo es poder ver el member recién creado en el listado de members.
 
 * **Funcionalidad asociada**: Members
 
@@ -951,7 +951,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 097 - Create Member With Invalid Email - Random Data
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando un correo no válido. Debería mostrarse un error indicando que el correo es incorrecto y no debería aparecer un nuevo miembro con el correo inválido en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -959,7 +959,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 098 - Create Member With Invalid Email - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando un correo no válido. Debería mostrarse un error indicando que el correo es incorrecto y no debería aparecer un nuevo miembro con el correo inválido en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -967,7 +967,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 099 - Create Member With Invalid Email - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Intenta crear un miembro utilizando un correo no válido. Debería mostrarse un error indicando que el correo es incorrecto y no debería aparecer un nuevo miembro con el correo inválido en la lista de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1024,7 +1024,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 106 - Edit Member - Random Data
 
-* **Descripción**: 
+* **Descripción**: Edita un member actualizando su nombre y correo. Los cambios deben verse reflejados en el listado de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1032,7 +1032,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 107 - Edit Member - Pseudo Random Data Pool
 
-* **Descripción**: 
+* **Descripción**: Edita un member actualizando su nombre y correo. Los cambios deben verse reflejados en el listado de members.
 
 * **Funcionalidad asociada**: Members 
 
@@ -1040,7 +1040,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 108 - Edit Member - A-priori Data Pool
 
-* **Descripción**: 
+* **Descripción**: Edita un member actualizando su nombre y correo. Los cambios deben verse reflejados en el listado de members.
 
 * **Funcionalidad asociada**: Members 
 
