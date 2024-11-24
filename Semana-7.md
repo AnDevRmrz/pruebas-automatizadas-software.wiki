@@ -139,22 +139,24 @@ Los datos se generaron con la libreria de Faker de javascript.
 
 ### Escenarios de prueba - Estrategia pool de datos (pseudo) aleatorio dinámico 
 
-Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos hechos desde mockaroo, y se conectaron a la API gratuita de mockaroo por el endpoint GET, donde se observan para cada feature las siguientes columnas:
+Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos generados desde mockaroo, y se conectaron a la API gratuita del mismo por el endpoint GET, donde se observan para cada feature las siguientes columnas:
 
 
 * Post: 
 
 * Page: ENDPOINT GET - https://my.api.mockaroo.com/page.json?key=c9aaf1c0
-
 ![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
 
 * Tag:
-* Member:
+
+* Member: ENDPOINT GET - https://my.api.mockaroo.com/Member.json?key=a74153e0, https://my.api.mockaroo.com/MemberInvalidEmail.json?key=a74153e0, https://my.api.mockaroo.com/MemberLongNote.json?key=a74153e0, https://my.api.mockaroo.com/MemberLongName.json?key=a74153e0
+![image](https://github.com/user-attachments/assets/e26f3c15-daf2-4b79-8125-131e16ece63b)
+
 * Settings:
 
 ### Escenarios de prueba - Estrategia pool de datos a-priori
 
-Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se descargaron en formato JSON en la carpeta del repositorio "data", donde se observan para cada feature las siguientes columnas:
+Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y se descargaron en formato JSON en la carpeta del repositorio "data", donde se observan para cada feature las siguientes columnas:
 
 * Post: 
 
@@ -163,7 +165,10 @@ Para el pool de datos a-priori se usaron los datos hechos desde mockaroo, y se d
 ![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
 
 * Tag:
-* Member:
+
+* Member: data/member/member_data.json, data/member/member_invalid_email_data.json, data/member/member_long_name_data.json, data/member/member_long_note_data.json
+![image](https://github.com/user-attachments/assets/e26f3c15-daf2-4b79-8125-131e16ece63b)
+
 * Settings:
 
 
