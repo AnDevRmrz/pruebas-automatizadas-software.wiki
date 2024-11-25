@@ -142,14 +142,17 @@ Los datos se generaron con la libreria de Faker de javascript.
 Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos generados desde mockaroo, y se conectaron a la API gratuita del mismo por el endpoint GET, donde se observan para cada feature las siguientes columnas:
 
 
-* Post: 
+* Post: ENDPOINT GET 
+  - https://my.api.mockaroo.com/Post.json?key=a74153e0
+  - https://my.api.mockaroo.com/PostLongExcerpt.json?key=a74153e0
+  - https://my.api.mockaroo.com/PostLongTitle.json?key=a74153e0
+![image](https://github.com/user-attachments/assets/9067d70c-3735-441a-aa50-9f98fd4a4754)
 
-* Page: ENDPOINT GET - https://my.api.mockaroo.com/page.json?key=c9aaf1c0
-![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
+* Page: ENDPOINT GET - https://my.api.mockaroo.com/Page.json?key=93170200
+![image](https://github.com/user-attachments/assets/fee93dd5-0b7d-4457-8bf5-c8bd45788519)
 
 * Tag: ENDPOINT GET - https://my.api.mockaroo.com/tag.json?key=75b08cb0
 ![image](https://github.com/user-attachments/assets/0ffceff4-2a5d-4b0d-8b92-63f38d969566)
-
 
 * Member: ENDPOINT GET 
   - https://my.api.mockaroo.com/Member.json?key=a74153e0
