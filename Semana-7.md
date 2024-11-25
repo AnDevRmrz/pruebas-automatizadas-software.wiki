@@ -251,7 +251,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Descripción**: Se intenta crear un tag con un título mayor a 191 caracteres. Se valida que se muestre un mensaje de error.
 
-* **Funcionalidad asociada**: Tags
+* **Funcionalidad asociada**: Tag
 
 ### Escenario Prueba 09:
 
@@ -259,7 +259,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Descripción**: Se intenta crear un tag con una descripción mayor a 500 caracteres. Se valida que se muestre un mensaje de error.
 
-* **Funcionalidad asociada**: Tags
+* **Funcionalidad asociada**: Tag
 
 ### Escenario Prueba 10:
 
@@ -331,7 +331,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Descripción**: Se intenta crear un tag con un título mayor a 191 caracteres. Se valida que se muestre un mensaje de error.
 
-* **Funcionalidad asociada**: Post
+* **Funcionalidad asociada**: Tag
 
 ### Escenario Prueba 19:
 
@@ -339,7 +339,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Descripción**: Se intenta crear un tag con una descripción mayor a 500 caracteres. Se valida que se muestre un mensaje de error.
 
-* **Funcionalidad asociada**: Post
+* **Funcionalidad asociada**: Tag
 
 ### Escenario Prueba 20:
 
@@ -347,7 +347,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Descripción**: Se intenta guardar un valor muy largo en el campo de language de la aplicación. Se valida que el valor haya sido guardado.
 
-* **Funcionalidad asociada**: Post
+* **Funcionalidad asociada**: Settings
 
 ### Escenario Prueba 21:
 
@@ -411,14 +411,15 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Descripción**: Se intenta crear un tag con un título mayor a 191 caracteres. Se valida que se muestre un mensaje de error.
 
-* **Funcionalidad asociada**: Post
+* **Funcionalidad asociada**: Tag
 
 ### Escenario Prueba 29:
 
 * **Id**: 029 - Create Tag With Huge Description - A-priori Data Pool
 
 * **Descripción**: Se intenta crear un tag con una descripción mayor a 500 caracteres. Se valida que se muestre un mensaje de error.
-* **Funcionalidad asociada**: Post
+
+* **Funcionalidad asociada**: Tag
 
 ### Escenario Prueba 30:
 
@@ -426,7 +427,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Descripción**: Se intenta guardar un valor muy largo en el campo de language de la aplicación. Se valida que el valor haya sido guardado.
 
-* **Funcionalidad asociada**: Post
+* **Funcionalidad asociada**: Settings
 
 ### Escenario Prueba 31:
 
