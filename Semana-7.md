@@ -141,7 +141,6 @@ Los datos se generaron con la libreria de Faker de javascript.
 
 Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos generados desde mockaroo, y se conectaron a la API gratuita del mismo por el endpoint GET, donde se observan para cada feature las siguientes columnas:
 
-
 * Post: ENDPOINT GET 
   - https://my.api.mockaroo.com/Post.json?key=a74153e0
   - https://my.api.mockaroo.com/PostLongExcerpt.json?key=a74153e0
@@ -168,10 +167,14 @@ Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos generados
 
 Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y se descargaron en formato JSON en la carpeta del repositorio "data", donde se observan para cada feature las siguientes columnas:
 
-* Post: 
+* Post:
+  - data/post/post_data.json
+  - data/post/post_long_excerpt_data.json
+  - data/post/post_long_title_data.json
+![image](https://github.com/user-attachments/assets/9067d70c-3735-441a-aa50-9f98fd4a4754)
 
 * Page: data/page.json
-![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
+![image](https://github.com/user-attachments/assets/fee93dd5-0b7d-4457-8bf5-c8bd45788519)
 
 * Tag: data/tag_input.json
 ![image](https://github.com/user-attachments/assets/0ffceff4-2a5d-4b0d-8b92-63f38d969566)
