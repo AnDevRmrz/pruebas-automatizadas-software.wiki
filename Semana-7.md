@@ -147,7 +147,9 @@ Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos generados
 * Page: ENDPOINT GET - https://my.api.mockaroo.com/page.json?key=c9aaf1c0
 ![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
 
-* Tag:
+* Tag: ENDPOINT GET - https://my.api.mockaroo.com/tag.json?key=75b08cb0
+![image](https://github.com/user-attachments/assets/0ffceff4-2a5d-4b0d-8b92-63f38d969566)
+
 
 * Member: ENDPOINT GET 
   - https://my.api.mockaroo.com/Member.json?key=a74153e0
@@ -156,7 +158,8 @@ Para el pool de datos (pseudo) aleatorio dinámico se usaron los datos generados
   - https://my.api.mockaroo.com/MemberLongName.json?key=a74153e0
 ![image](https://github.com/user-attachments/assets/e26f3c15-daf2-4b79-8125-131e16ece63b)
 
-* Settings:
+* Settings: ENDPOINT GET - https://my.api.mockaroo.com/settings.json?key=75b08cb0
+![image](https://github.com/user-attachments/assets/b4fa4f1f-dd77-47a7-b274-24e8bedf3920)
 
 ### Escenarios de prueba - Estrategia pool de datos a-priori
 
