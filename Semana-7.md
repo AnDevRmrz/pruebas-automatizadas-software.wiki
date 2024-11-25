@@ -425,7 +425,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 31:
 
-* **Id**: 031 - Create Page Valid Data
+* **Id**: 031 - Create Page Valid Data - Random Data
 
 * **Descripción**: Crear una page incluyendo el título y el contenido con datos validos. El page será publicado y se podrá ver en la lista de pages.
 
@@ -433,7 +433,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 32:
 
-* **Id**: 032 - Create Page Invalid Data
+* **Id**: 032 - Create Page Invalid Data - Random Data
 
 * **Descripción**: Crear una Page con datos invalidos incluyendo el título y el contenido. El titulo excede los 255 caracteres permitidos por ghost. La Page no podrá será publicada.
 
@@ -441,7 +441,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 33:
 
-* **Id**: 033 - Edit Page Valid Data
+* **Id**: 033 - Edit Page Valid Data - Random Data
 
 * **Descripción**: Editar una page cambiando el título y el contenido. La page será editada y se podrá ver actualizada en la lista de pages.
 
@@ -449,7 +449,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 34:
 
-* **Id**: 034 - Edit Page Invalid Data
+* **Id**: 034 - Edit Page Invalid Data - Random Data
 
 * **Descripción**: Editar una page cambiando el título y el contenido. El nuevo titulo excede los 255 caracteres permitidos y por lo tanto, La page no será editada.
 
@@ -457,7 +457,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 35:
 
-* **Id**: 035 - Preview Page Valid Data
+* **Id**: 035 - Preview Page Valid Data - Random Data
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título y la descripción se encuentran.
 
@@ -465,7 +465,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 36:
 
-* **Id**: 036 - Preview Page with Button Valid Data
+* **Id**: 036 - Preview Page with Button Valid Data - Random Data
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el boton con nombre que lleva a una nueva url, se encuentran.
 
@@ -473,7 +473,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 37:
 
-* **Id**: 037 - Preview Page with Button Invalid Data
+* **Id**: 037 - Preview Page with Button Invalid Data - Random Data
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el botón con nombre que lleva a una nueva url, se encuentran. Sin embargo, la url del boton no se coloca en formato de URL y ghost no muestra un error por esto.
 
@@ -481,7 +481,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 38:
 
-* **Id**: 038 - Filter Draft Page Valid Data
+* **Id**: 038 - Filter Draft Page Valid Data - Random Data
 
 * **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages.
 
@@ -489,7 +489,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 39:
 
-* **Id**: 039 - Filter Draft Page Invalid Data
+* **Id**: 039 - Filter Draft Page Invalid Data - Random Data
 
 * **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages. Sin embargo, la página al salir y no guardar se deja con el título que excede los 255 caracteres y ghost no arroja un error de longitud de título sino de no guardar cambios.
 
@@ -497,7 +497,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 40:
 
-* **Id**: 040 - Delete Page
+* **Id**: 040 - Delete Page - Random Data
 
 * **Descripción**: Se crea una Page y se elimina de forma exitosa desde la lista de pages.
 
@@ -505,7 +505,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 41:
 
-* **Id**: 041 - Create Page Valid Data
+* **Id**: 041 - Create Page Valid Data - Pseudo Random Data Pool
 
 * **Descripción**: Crear una page incluyendo el título y el contenido con datos validos. El page será publicado y se podrá ver en la lista de pages.
 
@@ -513,7 +513,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 42:
 
-* **Id**: 042 - Create Page Invalid Data
+* **Id**: 042 - Create Page Invalid Data - Pseudo Random Data Pool
 
 * **Descripción**: Crear una Page con datos invalidos incluyendo el título y el contenido. El titulo excede los 255 caracteres permitidos por ghost. La Page no podrá será publicada.
 
@@ -521,7 +521,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 43:
 
-* **Id**: 043 - Edit Page Valid Data
+* **Id**: 043 - Edit Page Valid Data - Pseudo Random Data Pool
 
 * **Descripción**: Editar una page cambiando el título y el contenido. La page será editada y se podrá ver actualizada en la lista de pages.
 
@@ -529,7 +529,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 44:
 
-* **Id**: 044 - Edit Page Invalid Data
+* **Id**: 044 - Edit Page Invalid Data - Pseudo Random Data Pool
 
 * **Descripción**: Editar una page cambiando el título y el contenido. El nuevo titulo excede los 255 caracteres permitidos y por lo tanto, La page no será editada.
 
@@ -537,7 +537,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 45:
 
-* **Id**: 045 - Preview Page Valid Data
+* **Id**: 045 - Preview Page Valid Data - Pseudo Random Data Pool
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título y la descripción se encuentran.
 
@@ -545,7 +545,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 46:
 
-* **Id**: 046 - Preview Page with Button Valid Data
+* **Id**: 046 - Preview Page with Button Valid Data - Pseudo Random Data Pool
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el boton con nombre que lleva a una nueva url, se encuentran.
 
@@ -553,7 +553,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 47:
 
-* **Id**: 047 - Preview Page with Button Invalid Data
+* **Id**: 047 - Preview Page with Button Invalid Data - Pseudo Random Data Pool
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el botón con nombre que lleva a una nueva url, se encuentran. Sin embargo, la url del boton no se coloca en formato de URL y ghost no muestra un error por esto.
 
@@ -561,7 +561,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 48:
 
-* **Id**: 048 - Filter Draft Page Valid Data
+* **Id**: 048 - Filter Draft Page Valid Data - Pseudo Random Data Pool
 
 * **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages.
 
@@ -569,7 +569,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 49:
 
-* **Id**: 049 - Filter Draft Page Invalid Data
+* **Id**: 049 - Filter Draft Page Invalid Data - Pseudo Random Data Pool
 
 * **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages. Sin embargo, la página al salir y no guardar se deja con el título que excede los 255 caracteres y ghost no arroja un error de longitud de título sino de no guardar cambios.
 
@@ -577,7 +577,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 50:
 
-* **Id**: 050 - Delete Page
+* **Id**: 050 - Delete Page - Pseudo Random Data Pool
 
 * **Descripción**: Se crea una Page y se elimina de forma exitosa desde la lista de pages.
 
@@ -585,7 +585,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 51:
 
-* **Id**: 051 - Create Page Valid Data
+* **Id**: 051 - Create Page Valid Data - A-priori Data Pool
 
 * **Descripción**: Crear una page incluyendo el título y el contenido con datos validos. El page será publicado y se podrá ver en la lista de pages.
 
@@ -593,7 +593,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 52:
 
-* **Id**: 052 - Create Page Invalid Data
+* **Id**: 052 - Create Page Invalid Data - A-priori Data Pool
 
 * **Descripción**: Crear una Page con datos invalidos incluyendo el título y el contenido. El titulo excede los 255 caracteres permitidos por ghost. La Page no podrá será publicada.
 
@@ -601,7 +601,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 53:
 
-* **Id**: 053 - Edit Page Valid Data
+* **Id**: 053 - Edit Page Valid Data - A-priori Data Pool
 
 * **Descripción**: Editar una page cambiando el título y el contenido. La page será editada y se podrá ver actualizada en la lista de pages.
 
@@ -609,7 +609,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 54:
 
-* **Id**: 054 - Edit Page Invalid Data
+* **Id**: 054 - Edit Page Invalid Data - A-priori Data Pool
 
 * **Descripción**: Editar una page cambiando el título y el contenido. El nuevo titulo excede los 255 caracteres permitidos y por lo tanto, La page no será editada.
 
@@ -617,7 +617,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 55:
 
-* **Id**: 055 - Preview Page Valid Data
+* **Id**: 055 - Preview Page Valid Data - A-priori Data Pool
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título y la descripción se encuentran.
 
@@ -625,7 +625,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 56:
 
-* **Id**: 056 - Preview Page with Button Valid Data
+* **Id**: 056 - Preview Page with Button Valid Data - A-priori Data Pool
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el boton con nombre que lleva a una nueva url, se encuentran.
 
@@ -633,7 +633,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 57:
 
-* **Id**: 057 - Preview Page with Button Invalid Data
+* **Id**: 057 - Preview Page with Button Invalid Data - A-priori Data Pool
 
 * **Descripción**: Previsualizar la page que se crea de forma exitosa, validando que el título, la descripción y el botón con nombre que lleva a una nueva url, se encuentran. Sin embargo, la url del boton no se coloca en formato de URL y ghost no muestra un error por esto.
 
@@ -641,7 +641,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 48:
 
-* **Id**: 058 - Filter Draft Page Valid Data
+* **Id**: 058 - Filter Draft Page Valid Data - A-priori Data Pool
 
 * **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages.
 
@@ -649,7 +649,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 59:
 
-* **Id**: 059 - Filter Draft Page Invalid Data
+* **Id**: 059 - Filter Draft Page Invalid Data - A-priori Data Pool
 
 * **Descripción**: Filtrar las paginas por draft y verificar que la página creada se encuentra en la lista de pages. Sin embargo, la página al salir y no guardar se deja con el título que excede los 255 caracteres y ghost no arroja un error de longitud de título sino de no guardar cambios.
 
@@ -657,7 +657,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 60:
 
-* **Id**: 060 - Delete Page
+* **Id**: 060 - Delete Page - A-priori Data Pool
 
 * **Descripción**: Se crea una Page y se elimina de forma exitosa desde la lista de pages.
 
