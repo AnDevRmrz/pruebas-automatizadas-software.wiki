@@ -217,7 +217,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 004 Create Post With a Title Longer Than 255 Characters - Random Data
 
-* **Descripción**: Se crea un post con titulo mayor a 255 caracteres. Se valida que se muestre un error.
+* **Descripción**: Se crea un post con título mayor a 255 caracteres. Se valida que se muestre un error.
 
 * **Funcionalidad asociada**: Post
 
@@ -225,7 +225,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 005 Edit Post With a Title Longer Than 255 Characters - Random Data
 
-* **Descripción**: Se crea un post, se edita y se le asigna un titulo con una longitud mayor a 255 caracteres y se valida que se muestre un error.
+* **Descripción**: Se crea un post, se edita y se le asigna un título con una longitud mayor a 255 caracteres y se valida que se muestre un error.
 
 * **Funcionalidad asociada**: Post
 
@@ -249,7 +249,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 008 - Create Tag With Huge Title - Random Data
 
-* **Descripción**: Se intenta crear un tag con un titulo mayor a 191 caracteres. Se valida que se muestre un mensaje de error.
+* **Descripción**: Se intenta crear un tag con un título mayor a 191 caracteres. Se valida que se muestre un mensaje de error.
 
 * **Funcionalidad asociada**: Tags
 
@@ -257,7 +257,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 * **Id**: 009 - Create Tag With Huge Description - Random Data
 
-* **Descripción**: Se intenta crear un tag con un descripción mayor a 500 caracteres. Se valida que se muestre un mensaje de error.
+* **Descripción**: Se intenta crear un tag con una descripción mayor a 500 caracteres. Se valida que se muestre un mensaje de error.
 
 * **Funcionalidad asociada**: Tags
 
@@ -271,7 +271,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 11:
 
-* **Id**: 011 - createPostValidData
+* **Id**: 011 Create Post - Pseudo Random Data Pool
 
 * **Descripción**: Se valida que con la información registrada en el post se pueda realizar la publicación del mismo.
 
@@ -279,79 +279,79 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 12:
 
-* **Id**: 012 - createPostMinimumData
+* **Id**: 012 Edit Post - Pseudo Random Data Pool
 
-* **Descripción**: Se valida la creación de un post con la mínima información en título y contenido.
+* **Descripción**: Se crea un post y luego se edita. Se valida que el post se actualice en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 13:
 
-* **Id**: 013 - createPostExceedingLimits
+* **Id**: 013 Delete Post - Pseudo Random Data Pool
 
-* **Descripción**: Se valida si es posible realizar la creación del post con título y contenido de mas de 255 caracteres.
+* **Descripción**: Se crea un post y luego se elimina. Se valida que el post no exista en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 14:
 
-* **Id**: 014 - createPostOnlySpaces
+* **Id**: 014 Create Post With a Title Longer Than 255 Characters - Pseudo Random Data Pool
 
-* **Descripción**: Se valida si es posible realizar la creación de un post con espacios vacíos.
+* **Descripción**: Se crea un post con título mayor a 255 caracteres. Se valida que se muestre un error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 15:
 
-* **Id**: 015 - createPostSpecialCharacters
+* **Id**: 015 Edit Post With a Title Longer Than 255 Characters - Pseudo Random Data Pool
 
-* **Descripción**: Se valida la creación de un post con título y contenido que contengan caracteres especiales.
+* **Descripción**: Se crea un post, se edita y se le asigna un título con una longitud mayor a 255 caracteres y se valida que se muestre un error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 16:
 
-* **Id**: 016 - editPostValidData
+* **Id**: 016 Create Post With a Excerpt Longer Than 300 Characters - Pseudo Random Data Pool
 
-* **Descripción**: Se valida que sea posible realizar edit sobre un post ya creado.
+* **Descripción**: Se intenta crea un post con un excerpt mayor a 300 caracteres. Se valida que falle y que no aparezca en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 17:
 
-* **Id**: 017 - editPostWithValidation
+* **Id**: 017 Edit Post With a Excerpt Longer Than 300 Characters - Pseudo Random Data Pool
 
-* **Descripción**: Se realiza validación de que un post pueda ser editado teniendo en cuenta que no se elimine lo que ya tiene contenido.
+* **Descripción**: Se crea un post, se intenta editar un post con un excerpt mayor a 300 caracteres. Se valida que falle y que no aparezca las ediciones en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 18:
 
-* **Id**: 018 - editPostExceedingLimits
+* **Id**: 018 - Create Tag With Huge Title - Pseudo Random Data Pool
 
-* **Descripción**: Se valida la cantidad de caracteres no debe exceder el límite al momento de editar un post.
+* **Descripción**: Se intenta crear un tag con un título mayor a 191 caracteres. Se valida que se muestre un mensaje de error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 19:
 
-* **Id**: 019 - deleteNewlyCreatedPost
+* **Id**: 019 - Create Tag With Huge Description - Pseudo Random Data Pool
 
-* **Descripción**: Se valida la eliminación de un post recien creado.
+* **Descripción**: Se intenta crear un tag con una descripción mayor a 500 caracteres. Se valida que se muestre un mensaje de error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 20:
 
-* **Id**: 020 - deletePublishedPost
+* **Id**: 020 - Settings - Set General Language With Huge Value - Pseudo Random Data Pool
 
-* **Descripción**: Se valida la eliminación de un post ya creado con anterioridad
+* **Descripción**: Se intenta guardar un valor muy largo en el campo de language de la aplicación. Se valida que el valor haya sido guardado.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 21:
 
-* **Id**: 021 - createPostValidData
+* **Id**: 021 Create Post - A-priori Data Pool
 
 * **Descripción**: Se valida que con la información registrada en el post se pueda realizar la publicación del mismo.
 
@@ -359,73 +359,72 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 22:
 
-* **Id**: 022 - createPostMinimumData
+* **Id**: 022 Edit Post - A-priori Data Pool
 
-* **Descripción**: Se valida la creación de un post con la mínima información en título y contenido.
+* **Descripción**: Se crea un post y luego se edita. Se valida que el post se actualice en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 23:
 
-* **Id**: 023 - createPostExceedingLimits
+* **Id**: 023 Delete Post - A-priori Data Pool
 
-* **Descripción**: Se valida si es posible realizar la creación del post con título y contenido de mas de 255 caracteres.
+* **Descripción**: Se crea un post y luego se elimina. Se valida que el post no exista en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 24:
 
-* **Id**: 024 - createPostOnlySpaces
+* **Id**: 024 Create Post With a Title Longer Than 255 Characters - A-priori Data Pool
 
-* **Descripción**: Se valida si es posible realizar la creación de un post con espacios vacíos.
+* **Descripción**: Se crea un post con título mayor a 255 caracteres. Se valida que se muestre un error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 25:
 
-* **Id**: 025 - createPostSpecialCharacters
+* **Id**: 025 Edit Post With a Title Longer Than 255 Characters -A-priori Data Pool
 
-* **Descripción**: Se valida la creación de un post con título y contenido que contengan caracteres especiales.
+* **Descripción**: Se crea un post, se edita y se le asigna un título con una longitud mayor a 255 caracteres y se valida que se muestre un error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 26:
 
-* **Id**: 026 - editPostValidData
+* **Id**: 026 Create Post With a Excerpt Longer Than 300 Characters - A-priori Data Pool
 
-* **Descripción**: Se valida que sea posible realizar edit sobre un post ya creado.
+* **Descripción**: Se intenta crea un post con un excerpt mayor a 300 caracteres. Se valida que falle y que no aparezca en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 27:
 
-* **Id**: 027 - editPostWithValidation
+* **Id**: 027 Edit Post With a Excerpt Longer Than 300 Characters - A-priori Data Pool
 
-* **Descripción**: Se realiza validación de que un post pueda ser editado teniendo en cuenta que no se elimine lo que ya tiene contenido.
+* **Descripción**: Se crea un post, se intenta editar un post con un excerpt mayor a 300 caracteres. Se valida que falle y que no aparezca las ediciones en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 28:
 
-* **Id**: 028 - editPostExceedingLimits
+* **Id**: 028 - Create Tag With Huge Title - A-priori Data Pool
 
-* **Descripción**: Se valida la cantidad de caracteres no debe exceder el límite al momento de editar un post.
+* **Descripción**: Se intenta crear un tag con un título mayor a 191 caracteres. Se valida que se muestre un mensaje de error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 29:
 
-* **Id**: 029 - deleteNewlyCreatedPost
+* **Id**: 029 - Create Tag With Huge Description - A-priori Data Pool
 
-* **Descripción**: Se valida la eliminación de un post recien creado.
-
+* **Descripción**: Se intenta crear un tag con una descripción mayor a 500 caracteres. Se valida que se muestre un mensaje de error.
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 30:
 
-* **Id**: 030 - deletePublishedPost
+* **Id**: 030 - Settings - Set General Language With Huge Value - A-priori Data Pool
 
-* **Descripción**: Se valida la eliminación de un post ya creado con anterioridad
+* **Descripción**: Se intenta guardar un valor muy largo en el campo de language de la aplicación. Se valida que el valor haya sido guardado.
 
 * **Funcionalidad asociada**: Post
 
