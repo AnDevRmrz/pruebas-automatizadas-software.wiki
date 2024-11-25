@@ -1154,11 +1154,11 @@ Se reportan, en el sistema de registro de incidencias, por lo menos 10 defectos 
 
 * Issue 1: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/51
 * Issue 2: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/52
-* Issue 3:
-* Issue 4:
-* Issue 5:
-* Issue 6:
-* Issue 7:
-* Issue 8:
+* Issue 3: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/58
+* Issue 4: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/59
+* Issue 5: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/60
+* Issue 6: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/61
+* Issue 7: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/62
+* Issue 8: https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/63
 * Issue 9:
 * Issue 10:
