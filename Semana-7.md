@@ -191,7 +191,7 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 01:
 
-* **Id**: 001 - createPostValidData
+* **Id**: 001 Create Post - Random Data
 
 * **Descripción**: Se valida que con la información registrada en el post se pueda realizar la publicación del mismo.
 
@@ -199,75 +199,75 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 
 ### Escenario Prueba 02:
 
-* **Id**: 002 - createPostMinimumData
+* **Id**: 002 Edit Post - Random Data
 
-* **Descripción**: Se valida la creación de un post con la mínima información en título y contenido.
+* **Descripción**: Se crea un post y luego se edita. Se valida que el post se actualice en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 02:
 
-* **Id**: 003 - createPostExceedingLimits
+* **Id**: 003 Delete Post - Random Data
 
-* **Descripción**: Se valida si es posible realizar la creación del post con título y contenido de mas de 255 caracteres.
+* **Descripción**: Se crea un post y luego se elimina. Se valida que el post no exista en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 04:
 
-* **Id**: 004 - createPostOnlySpaces
+* **Id**: 004 Create Post With a Title Longer Than 255 Characters - Random Data
 
-* **Descripción**: Se valida si es posible realizar la creación de un post con espacios vacíos.
+* **Descripción**: Se crea un post con titulo mayor a 255 caracteres. Se valida que se muestre un error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 05:
 
-* **Id**: 005 - createPostSpecialCharacters
+* **Id**: 005 Edit Post With a Title Longer Than 255 Characters - Random Data
 
-* **Descripción**: Se valida la creación de un post con título y contenido que contengan caracteres especiales.
+* **Descripción**: Se crea un post, se edita y se le asigna un titulo con una longitud mayor a 255 caracteres y se valida que se muestre un error.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 06:
 
-* **Id**: 006 - editPostValidData
+* **Id**: 006 Create Post With a Excerpt Longer Than 300 Characters - Random Data
 
-* **Descripción**: Se valida que sea posible realizar edit sobre un post ya creado.
+* **Descripción**: Se intenta crea un post con un excerpt mayor a 300 caracteres. Se valida que falle y que no aparezca en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 07:
 
-* **Id**: 007 - editPostWithValidation
+* **Id**: 007 Edit Post With a Excerpt Longer Than 300 Characters - Random Data
 
-* **Descripción**: Se realiza validación de que un post pueda ser editado teniendo en cuenta que no se elimine lo que ya tiene contenido.
+* **Descripción**: Se crea un post, se intenta editar un post con un excerpt mayor a 300 caracteres. Se valida que falle y que no aparezca las ediciones en el listado de posts.
 
 * **Funcionalidad asociada**: Post
 
 ### Escenario Prueba 08:
 
-* **Id**: 008 - editPostExceedingLimits
+* **Id**: 008 - Create Tag With Huge Title - Random Data
 
-* **Descripción**: Se valida la cantidad de caracteres no debe exceder el límite al momento de editar un post.
+* **Descripción**: Se intenta crear un tag con un titulo mayor a 191 caracteres. Se valida que se muestre un mensaje de error.
 
-* **Funcionalidad asociada**: Post
+* **Funcionalidad asociada**: Tags
 
 ### Escenario Prueba 09:
 
-* **Id**: 009 - deleteNewlyCreatedPost
+* **Id**: 009 - Create Tag With Huge Description - Random Data
 
-* **Descripción**: Se valida la eliminación de un post recien creado.
+* **Descripción**: Se intenta crear un tag con un descripción mayor a 500 caracteres. Se valida que se muestre un mensaje de error.
 
-* **Funcionalidad asociada**: Post
+* **Funcionalidad asociada**: Tags
 
 ### Escenario Prueba 10:
 
-* **Id**: 010 - deletePublishedPost
+* **Id**: 010 - Settings - Set General Language With Huge Value- Random Data
 
-* **Descripción**: Se valida la eliminación de un post ya creado con anterioridad
+* **Descripción**: Se intenta guardar un valor muy largo en el campo de language de la aplicación. Se valida que el valor haya sido guardado.
 
-* **Funcionalidad asociada**: Post
+* **Funcionalidad asociada**: Settings
 
 ### Escenario Prueba 11:
 
