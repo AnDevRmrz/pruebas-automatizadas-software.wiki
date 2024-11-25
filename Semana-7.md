@@ -170,7 +170,8 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
 * Page: data/page.json
 ![{09492C84-1E15-4E35-9C42-3B412AFE626F}](https://github.com/user-attachments/assets/58c8a6ed-22b9-453f-8b98-add6ee4531ff)
 
-* Tag:
+* Tag: data/tag_input.json
+![image](https://github.com/user-attachments/assets/0ffceff4-2a5d-4b0d-8b92-63f38d969566)
 
 * Member: 
   - data/member/member_data.json
@@ -179,8 +180,8 @@ Para el pool de datos a-priori se usaron los datos generados desde mockaroo, y s
   - data/member/member_long_note_data.json
 ![image](https://github.com/user-attachments/assets/e26f3c15-daf2-4b79-8125-131e16ece63b)
 
-* Settings:
-
+* Settings: data/settings_input.json
+![image](https://github.com/user-attachments/assets/b4fa4f1f-dd77-47a7-b274-24e8bedf3920)
 
 ### Escenario Prueba 01:
 
