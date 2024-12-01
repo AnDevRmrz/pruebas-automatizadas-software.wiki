@@ -2,12 +2,12 @@
 La estrategia de pruebas puede ser descargada del siguiente link 
 
 # Inventario de Pruebas
-El inventario de pruebas puede ser descargada del siguiente link
+El inventario de pruebas puede ser descargado del siguiente link
 
-# Video explicativo
+# Video Explicativo
 Para ver el video haga click en el siguiente link
 
-# Bugs reportados
+# Bugs Reportados
  
 - [Bug 1](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/77)
 - [Bug 2](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/78)
