@@ -7,6 +7,8 @@ El inventario de pruebas puede ser descargado del siguiente [enlace](https://doc
 # Video Explicativo
 Para ver el video haga click en el siguiente enlace
 
+[Video Estrategia Final](https://youtu.be/lcrwtrk9f0A)
+
 # Bugs Reportados
  
 - [Bug 1](https://github.com/AnDevRmrz/pruebas-automatizadas-software/issues/77)
