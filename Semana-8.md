@@ -2,7 +2,7 @@
 La estrategia de pruebas puede ser descargada del siguiente enlace
 
 # Inventario de Pruebas
-El inventario de pruebas puede ser descargado del siguiente enlace
+El inventario de pruebas puede ser descargado del siguiente [enlace](https://docs.google.com/spreadsheets/d/12EhzTTc36a4iJ3i9QWLDgWkgSX_9Jm1W/edit?usp=sharing&ouid=111176627834140431182&rtpof=true&sd=true).
 
 # Video Explicativo
 Para ver el video haga click en el siguiente enlace
