@@ -1,11 +1,11 @@
 # Estrategia de Pruebas
-La estrategia de pruebas puede ser descargada del siguiente link 
+La estrategia de pruebas puede ser descargada del siguiente enlace
 
 # Inventario de Pruebas
-El inventario de pruebas puede ser descargado del siguiente link
+El inventario de pruebas puede ser descargado del siguiente enlace
 
 # Video Explicativo
-Para ver el video haga click en el siguiente link
+Para ver el video haga click en el siguiente enlace
 
 # Bugs Reportados
  
